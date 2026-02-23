@@ -1,0 +1,1280 @@
+2026-02-23 09:59:10,620 - Knowledge - INFO - Created shared MongoDB connection pool
+2026-02-23 09:59:10,994 - Knowledge - INFO - Starting Knowledge Graph processing with 20 threads
+2026-02-23 09:59:11,170 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2026-02-23 09:59:11,316 - Knowledge - INFO - Knowledge Graph concurrency configuration: workers=20, max_batch_size=10, max_concurrent_llm_calls=50
+2026-02-23 09:59:13,074 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-02-23 09:59:13,244 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2026-02-23 09:59:13,450 - Knowledge - INFO - load persisted knowledge: begin
+2026-02-23 09:59:13,642 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-02-23 09:59:13,845 - Knowledge - INFO - load persisted knowledge: end
+2026-02-23 09:59:14,047 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2026-02-23 09:59:14,243 - Knowledge - INFO - Redis support added with prefix knowledge:b5537ne:
+2026-02-23 09:59:14,606 - Knowledge - INFO - Starting knowledge initialization for ID: W6jr4h-b5537ne
+2026-02-23 09:59:14,771 - Knowledge - INFO - 🔍 Checking Redis for build_id: b5537ne
+2026-02-23 09:59:14,961 - Knowledge - INFO - 🔍 Full session ID: W6jr4h-b5537ne
+2026-02-23 09:59:15,146 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b5537ne:
+2026-02-23 09:59:15,342 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2026-02-23 09:59:15,523 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-02-23 09:59:15,688 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b5537ne
+2026-02-23 09:59:15,854 - Knowledge - WARNING - ❌ No Redis cache found
+2026-02-23 09:59:16,070 - Knowledge - INFO - 📁 Loading knowledge from disk...
+2026-02-23 09:59:16,291 - Knowledge - INFO - load persisted docinfo: begin
+2026-02-23 09:59:16,466 - Knowledge - INFO - load persisted docinfo: end
+2026-02-23 09:59:16,648 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2026-02-23 09:59:16,810 - Knowledge - INFO - ✅ load_from_redis method found - attempting Redis load
+2026-02-23 09:59:16,993 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2026-02-23 09:59:17,223 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b5537ne
+2026-02-23 09:59:17,450 - Knowledge - WARNING - ❌ No Redis cache found
+2026-02-23 09:59:17,648 - Knowledge - INFO - ❌ Redis load returned False - falling back to file loading
+2026-02-23 09:59:17,828 - Knowledge - INFO - load persisted knowledge: begin
+2026-02-23 09:59:17,985 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2026-02-23 09:59:18,178 - Knowledge - INFO - load persisted knowledge: end
+2026-02-23 09:59:18,374 - Knowledge - INFO - 📁 Disk load complete in 2.13s
+2026-02-23 09:59:18,536 - Knowledge - INFO - Populating ingest queue with source files...
+2026-02-23 09:59:18,802 - Knowledge - INFO - Added 256 files from /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511 to ingest queue
+2026-02-23 09:59:18,972 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 160, Duration: 0ms
+2026-02-23 09:59:19,124 - Knowledge - INFO - Worker kw1 created using shared MongoDB connection pool
+2026-02-23 09:59:19,319 - Knowledge - INFO - knowledge worker kw1 start
+2026-02-23 09:59:19,321 - Knowledge - INFO - Worker kw2 created using shared MongoDB connection pool
+2026-02-23 09:59:19,478 - Knowledge - INFO - [kw1] Queue=256, InProgress=0, PendingWorkers=0/1, Completed=0/256 (0.0%)
+2026-02-23 09:59:19,568 - Knowledge - INFO - knowledge worker kw2 start
+2026-02-23 09:59:19,568 - Knowledge - INFO - Worker kw3 created using shared MongoDB connection pool
+2026-02-23 09:59:19,693 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=256, active_workers=0/2
+2026-02-23 09:59:19,807 - Knowledge - INFO - [kw2] Queue=256, InProgress=0, PendingWorkers=0/2, Completed=0/256 (0.0%)
+2026-02-23 09:59:19,917 - Knowledge - INFO - knowledge worker kw3 start
+2026-02-23 09:59:19,918 - Knowledge - INFO - Worker kw4 created using shared MongoDB connection pool
+2026-02-23 09:59:20,004 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/RequestHandler.cpp
+2026-02-23 09:59:20,095 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=256, active_workers=1/3
+2026-02-23 09:59:20,162 - Knowledge - INFO - [kw3] Queue=250, InProgress=0, PendingWorkers=1/3, Completed=0/256 (0.0%)
+2026-02-23 09:59:20,250 - Knowledge - INFO - knowledge worker kw4 start
+2026-02-23 09:59:20,250 - Knowledge - INFO - Worker kw5 created using shared MongoDB connection pool
+2026-02-23 09:59:20,375 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/Module.h
+2026-02-23 09:59:20,483 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/RequestHandler.h
+2026-02-23 09:59:20,554 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=250, active_workers=2/4
+2026-02-23 09:59:20,624 - Knowledge - INFO - [kw4] Queue=244, InProgress=0, PendingWorkers=2/4, Completed=0/256 (0.0%)
+2026-02-23 09:59:20,763 - Knowledge - INFO - knowledge worker kw5 start
+2026-02-23 09:59:20,763 - Knowledge - INFO - Worker kw6 created using shared MongoDB connection pool
+2026-02-23 09:59:20,848 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/Module.h (ext=.h, size=919)
+2026-02-23 09:59:20,945 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/README.md
+2026-02-23 09:59:21,022 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.h
+2026-02-23 09:59:21,100 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=244, active_workers=3/5
+2026-02-23 09:59:21,181 - Knowledge - INFO - [kw5] Queue=238, InProgress=0, PendingWorkers=3/5, Completed=0/256 (0.0%)
+2026-02-23 09:59:21,296 - Knowledge - INFO - knowledge worker kw6 start
+2026-02-23 09:59:21,297 - Knowledge - INFO - Worker kw7 created using shared MongoDB connection pool
+2026-02-23 09:59:21,366 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManagerImplementation.h
+2026-02-23 09:59:21,442 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/README.md (ext=.md, size=666)
+2026-02-23 09:59:21,532 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/test/README.md
+2026-02-23 09:59:21,617 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManager.cpp
+2026-02-23 09:59:21,728 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=238, active_workers=4/6
+2026-02-23 09:59:21,844 - Knowledge - INFO - [kw6] Queue=232, InProgress=0, PendingWorkers=4/6, Completed=0/256 (0.0%)
+2026-02-23 09:59:21,924 - Knowledge - INFO - knowledge worker kw7 start
+2026-02-23 09:59:21,925 - Knowledge - INFO - Worker kw8 created using shared MongoDB connection pool
+2026-02-23 09:59:21,997 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManager.h
+2026-02-23 09:59:22,085 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/Module.cpp
+2026-02-23 09:59:22,199 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/test/README.md (ext=.md, size=68131)
+2026-02-23 09:59:22,307 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/README.md
+2026-02-23 09:59:22,382 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/Module.h
+2026-02-23 09:59:22,470 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=232, active_workers=5/7
+2026-02-23 09:59:22,596 - Knowledge - INFO - [kw7] Queue=226, InProgress=0, PendingWorkers=5/7, Completed=0/256 (0.0%)
+2026-02-23 09:59:22,680 - Knowledge - INFO - knowledge worker kw8 start
+2026-02-23 09:59:22,681 - Knowledge - INFO - Worker kw9 created using shared MongoDB connection pool
+2026-02-23 09:59:22,787 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/CMakeLists.txt
+2026-02-23 09:59:22,899 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 09:59:22,964 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/test/RDKWMJsonL3Test.sh
+2026-02-23 09:59:23,061 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/README.md (ext=.md, size=1104)
+2026-02-23 09:59:23,139 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/Module.h (ext=.h, size=874)
+2026-02-23 09:59:23,228 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManager.cpp
+2026-02-23 09:59:23,301 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=226, active_workers=6/8
+2026-02-23 09:59:23,414 - Knowledge - INFO - [kw8] Queue=220, InProgress=0, PendingWorkers=6/8, Completed=0/256 (0.0%)
+2026-02-23 09:59:23,521 - Knowledge - INFO - knowledge worker kw9 start
+2026-02-23 09:59:23,522 - Knowledge - INFO - Worker kw10 created using shared MongoDB connection pool
+2026-02-23 09:59:23,643 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/CMakeLists.txt (ext=.txt, size=4756)
+2026-02-23 09:59:23,727 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManagerImplementation.cpp
+2026-02-23 09:59:23,810 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/test/RDKWMJsonL3Test.sh (ext=.sh, size=62038)
+2026-02-23 09:59:23,920 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.cpp
+2026-02-23 09:59:24,007 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerTelemetryReporting.cpp
+2026-02-23 09:59:24,080 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerImplementation.cpp
+2026-02-23 09:59:24,149 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryFilters.h
+2026-02-23 09:59:24,265 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=220, active_workers=7/9
+2026-02-23 09:59:24,354 - Knowledge - INFO - [kw9] Queue=214, InProgress=0, PendingWorkers=7/9, Completed=0/256 (0.0%)
+2026-02-23 09:59:24,457 - Knowledge - INFO - knowledge worker kw10 start
+2026-02-23 09:59:24,457 - Knowledge - INFO - Worker kw11 created using shared MongoDB connection pool
+2026-02-23 09:59:24,582 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManager.cpp
+2026-02-23 09:59:24,697 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/CHANGELOG.md
+2026-02-23 09:59:24,768 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/Module.h
+2026-02-23 09:59:24,849 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/Module.cpp
+2026-02-23 09:59:24,919 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/LifecycleInterfaceConnector.h
+2026-02-23 09:59:25,051 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/Module.cpp
+2026-02-23 09:59:25,134 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetricsImplementation.h
+2026-02-23 09:59:25,223 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CMakeLists.txt
+2026-02-23 09:59:25,335 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=214, active_workers=8/10
+2026-02-23 09:59:25,446 - Knowledge - INFO - [kw10] Queue=208, InProgress=0, PendingWorkers=8/10, Completed=0/256 (0.0%)
+2026-02-23 09:59:25,539 - Knowledge - INFO - knowledge worker kw11 start
+2026-02-23 09:59:25,539 - Knowledge - INFO - Worker kw12 created using shared MongoDB connection pool
+2026-02-23 09:59:25,738 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/CHANGELOG.md (ext=.md, size=1015)
+2026-02-23 09:59:25,836 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/Module.h (ext=.h, size=880)
+2026-02-23 09:59:25,957 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 09:59:26,035 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManager.h
+2026-02-23 09:59:26,118 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 09:59:26,207 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetricsImplementation.h (ext=.h, size=1778)
+2026-02-23 09:59:26,285 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CMakeLists.txt (ext=.txt, size=2818)
+2026-02-23 09:59:26,364 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindSqlite.cmake
+2026-02-23 09:59:26,437 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=208, active_workers=9/11
+2026-02-23 09:59:26,533 - Knowledge - INFO - [kw11] Queue=202, InProgress=0, PendingWorkers=9/11, Completed=0/256 (0.0%)
+2026-02-23 09:59:26,628 - Knowledge - INFO - knowledge worker kw12 start
+2026-02-23 09:59:26,629 - Knowledge - INFO - Worker kw13 created using shared MongoDB connection pool
+2026-02-23 09:59:26,656 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManagerImplementation.h (small file (3012 bytes))
+2026-02-23 09:59:26,731 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cov_build.sh
+2026-02-23 09:59:26,823 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManager.h
+2026-02-23 09:59:26,900 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/CHANGELOG.md
+2026-02-23 09:59:27,018 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/CMakeLists.txt
+2026-02-23 09:59:27,092 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerTelemetryReporting.h
+2026-02-23 09:59:27,193 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/CMakeLists.txt
+2026-02-23 09:59:27,275 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindDL.cmake
+2026-02-23 09:59:27,420 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindSqlite.cmake (ext=.cmake, size=771)
+2026-02-23 09:59:27,509 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGStreamerVideo.cmake
+2026-02-23 09:59:27,579 - Knowledge - INFO - Batch sizing: calculated=6, max_allowed=10, queue=202, active_workers=10/12
+2026-02-23 09:59:27,650 - Knowledge - INFO - [kw12] Queue=196, InProgress=0, PendingWorkers=10/12, Completed=0/256 (0.0%)
+2026-02-23 09:59:27,726 - Knowledge - INFO - knowledge worker kw13 start
+2026-02-23 09:59:27,726 - Knowledge - INFO - Worker kw14 created using shared MongoDB connection pool
+2026-02-23 09:59:27,853 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManager.h (small file (2180 bytes))
+2026-02-23 09:59:28,059 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/CMakeLists.txt
+2026-02-23 09:59:28,127 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/CHANGELOG.md (ext=.md, size=1015)
+2026-02-23 09:59:28,259 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/CMakeLists.txt (ext=.txt, size=3611)
+2026-02-23 09:59:28,384 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetrics.h
+2026-02-23 09:59:28,481 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/CMakeLists.txt (ext=.txt, size=3149)
+2026-02-23 09:59:28,552 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindDL.cmake (ext=.cmake, size=796)
+2026-02-23 09:59:28,633 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGStreamer.cmake
+2026-02-23 09:59:28,725 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindRDKStorageManager.cmake
+2026-02-23 09:59:28,815 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNEXUS.cmake
+2026-02-23 09:59:28,917 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=196, active_workers=11/13
+2026-02-23 09:59:28,975 - Knowledge - INFO - [kw13] Queue=190, InProgress=0, PendingWorkers=11/13, Completed=0/256 (0.0%)
+2026-02-23 09:59:29,063 - Knowledge - INFO - knowledge worker kw14 start
+2026-02-23 09:59:29,063 - Knowledge - INFO - Worker kw15 created using shared MongoDB connection pool
+2026-02-23 09:59:29,242 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/CMakeLists.txt (ext=.txt, size=3471)
+2026-02-23 09:59:29,352 - Knowledge - INFO - Worker kw4 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerImplementation.h
+2026-02-23 09:59:29,444 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/LifecycleInterfaceConnector.cpp
+2026-02-23 09:59:29,555 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/Module.h
+2026-02-23 09:59:29,656 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetricsImplementation.cpp
+2026-02-23 09:59:29,726 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindAC.cmake
+2026-02-23 09:59:29,838 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindLMPLAYER.cmake
+2026-02-23 09:59:29,919 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindRDKStorageManager.cmake (ext=.cmake, size=983)
+2026-02-23 09:59:30,073 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindTTS.cmake
+2026-02-23 09:59:30,140 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindBCM_HOST.cmake
+2026-02-23 09:59:30,211 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=190, active_workers=12/14
+2026-02-23 09:59:30,341 - Knowledge - INFO - [kw14] Queue=185, InProgress=0, PendingWorkers=12/14, Completed=0/256 (0.0%)
+2026-02-23 09:59:30,470 - Knowledge - INFO - knowledge worker kw15 start
+2026-02-23 09:59:30,472 - Knowledge - INFO - Worker kw16 created using shared MongoDB connection pool
+2026-02-23 09:59:31,037 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/Module.h (ext=.h, size=880)
+2026-02-23 09:59:31,175 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetrics.cpp
+2026-02-23 09:59:31,242 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindAC.cmake (ext=.cmake, size=1567)
+2026-02-23 09:59:31,315 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindLMPLAYER.cmake (ext=.cmake, size=1899)
+2026-02-23 09:59:31,431 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNXCLIENT.cmake
+2026-02-23 09:59:31,506 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindTTS.cmake (ext=.cmake, size=1379)
+2026-02-23 09:59:31,631 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerPlugin.json
+2026-02-23 09:59:31,707 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/CMakeLists.txt
+2026-02-23 09:59:31,791 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=185, active_workers=13/15
+2026-02-23 09:59:31,898 - Knowledge - INFO - [kw15] Queue=180, InProgress=0, PendingWorkers=13/15, Completed=0/256 (0.0%)
+2026-02-23 09:59:31,972 - Knowledge - INFO - knowledge worker kw16 start
+2026-02-23 09:59:31,972 - Knowledge - INFO - Worker kw17 created using shared MongoDB connection pool
+2026-02-23 09:59:32,240 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/Module.cpp
+2026-02-23 09:59:32,301 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindUdev.cmake
+2026-02-23 09:59:32,411 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCurl.cmake
+2026-02-23 09:59:32,489 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNXCLIENT.cmake (ext=.cmake, size=1813)
+2026-02-23 09:59:32,649 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCEC.cmake
+2026-02-23 09:59:32,760 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerPlugin.json (ext=.json, size=344)
+2026-02-23 09:59:32,858 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/CMakeLists.txt (ext=.txt, size=3324)
+2026-02-23 09:59:32,999 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsIarm.h
+2026-02-23 09:59:33,119 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=180, active_workers=14/16
+2026-02-23 09:59:33,220 - Knowledge - INFO - [kw16] Queue=175, InProgress=0, PendingWorkers=14/16, Completed=0/256 (0.0%)
+2026-02-23 09:59:33,300 - Knowledge - INFO - knowledge worker kw17 start
+2026-02-23 09:59:33,302 - Knowledge - INFO - Worker kw18 created using shared MongoDB connection pool
+2026-02-23 09:59:33,378 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/Module.cpp (ext=.cpp, size=765)
+2026-02-23 09:59:33,481 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindUdev.cmake (ext=.cmake, size=769)
+2026-02-23 09:59:33,575 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCurl.cmake (ext=.cmake, size=1002)
+2026-02-23 09:59:33,719 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/Findjsoncpp.cmake
+2026-02-23 09:59:33,819 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCEC.cmake (ext=.cmake, size=1947)
+2026-02-23 09:59:33,932 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerImplementation.cpp
+2026-02-23 09:59:34,052 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerImplementation.h
+2026-02-23 09:59:34,131 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLOG_MILESTONE.h
+2026-02-23 09:59:34,233 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/ContextUtils.h
+2026-02-23 09:59:34,320 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=175, active_workers=15/17
+2026-02-23 09:59:34,423 - Knowledge - INFO - [kw17] Queue=170, InProgress=0, PendingWorkers=15/17, Completed=0/256 (0.0%)
+2026-02-23 09:59:34,462 - Knowledge - INFO - Split /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.cpp (67848 bytes) into 3 chunks of ~32KB
+2026-02-23 09:59:34,524 - Knowledge - INFO - knowledge worker kw18 start
+2026-02-23 09:59:34,524 - Knowledge - INFO - Worker kw19 created using shared MongoDB connection pool
+2026-02-23 09:59:34,762 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNopoll.cmake
+2026-02-23 09:59:34,851 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGLIB.cmake
+2026-02-23 09:59:35,012 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/Findjsoncpp.cmake (ext=.cmake, size=1853)
+2026-02-23 09:59:35,099 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindDS.cmake
+2026-02-23 09:59:35,176 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/Module.h
+2026-02-23 09:59:35,298 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/Module.cpp
+2026-02-23 09:59:35,399 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLOG_MILESTONE.h (ext=.h, size=810)
+2026-02-23 09:59:35,571 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/StreamJSONOneShot.h
+2026-02-23 09:59:35,654 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/WSEndpoint.cpp
+2026-02-23 09:59:35,832 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=170, active_workers=16/18
+2026-02-23 09:59:36,044 - Knowledge - INFO - [LLM_CALL] Completed: cov_build.sh:chunk1, Duration: 6067ms, PromptTokens: 2888, CompletionTokens: 59, Cost: $0.00031
+2026-02-23 09:59:36,258 - Knowledge - INFO - [kw18] Queue=165, InProgress=0, PendingWorkers=16/18, Completed=0/256 (0.0%)
+2026-02-23 09:59:36,301 - Knowledge - INFO - knowledge worker kw19 start
+2026-02-23 09:59:36,302 - Knowledge - INFO - Worker kw20 created using shared MongoDB connection pool
+2026-02-23 09:59:36,492 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNopoll.cmake (ext=.cmake, size=1155)
+2026-02-23 09:59:36,551 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindLibSoup.cmake
+2026-02-23 09:59:36,633 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindPlabels.cmake
+2026-02-23 09:59:36,728 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindDS.cmake (ext=.cmake, size=1842)
+2026-02-23 09:59:36,842 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/Module.h (ext=.h, size=879)
+2026-02-23 09:59:36,951 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/Module.cpp (ext=.cpp, size=762)
+2026-02-23 09:59:37,054 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsgetRFCConfig.h
+2026-02-23 09:59:37,135 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsTelemetry.h
+2026-02-23 09:59:37,241 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/PingPong/PingPongDisabled.h
+2026-02-23 09:59:37,404 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cov_build.sh
+2026-02-23 09:59:37,404 - Knowledge - INFO - [LLM_CALL] Completed: StorageManager.cpp:chunk1, Duration: 8268ms, PromptTokens: 3132, CompletionTokens: 583, Cost: $0.00055
+2026-02-23 09:59:37,561 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=165, active_workers=17/19
+2026-02-23 09:59:37,670 - Knowledge - INFO - [kw19] Queue=160, InProgress=0, PendingWorkers=17/19, Completed=0/256 (0.0%)
+2026-02-23 09:59:37,764 - Knowledge - INFO - knowledge worker kw20 start
+2026-02-23 09:59:37,843 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCTRLM.cmake
+2026-02-23 09:59:37,965 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindLibSoup.cmake (ext=.cmake, size=1398)
+2026-02-23 09:59:38,037 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindPlabels.cmake (ext=.cmake, size=1051)
+2026-02-23 09:59:38,104 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindAamp.cmake
+2026-02-23 09:59:38,227 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManager.cpp
+2026-02-23 09:59:38,297 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManager.h
+2026-02-23 09:59:38,399 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsgetRFCConfig.h (ext=.h, size=1043)
+2026-02-23 09:59:38,465 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsTelemetry.h (ext=.h, size=1892)
+2026-02-23 09:59:38,566 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/PingPong/PingPongDisabled.h (ext=.h, size=1228)
+2026-02-23 09:59:38,817 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManager.cpp
+2026-02-23 09:59:38,818 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Roles/Client.h
+2026-02-23 09:59:38,959 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/JsonRpcInterface.h
+2026-02-23 09:59:39,085 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=160, active_workers=18/20
+2026-02-23 09:59:39,265 - Knowledge - INFO - [kw20] Queue=155, InProgress=0, PendingWorkers=18/20, Completed=0/256 (0.0%)
+2026-02-23 09:59:39,461 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCTRLM.cmake (ext=.cmake, size=1245)
+2026-02-23 09:59:39,582 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGStreamer.cmake (small file (2703 bytes))
+2026-02-23 09:59:39,708 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindIARMBus.cmake
+2026-02-23 09:59:39,873 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindSqliteSee.cmake
+2026-02-23 09:59:40,000 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindBCM_HOST.cmake (small file (2134 bytes))
+2026-02-23 09:59:40,096 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/README.md
+2026-02-23 09:59:40,210 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsThreadRAII.h
+2026-02-23 09:59:40,332 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsgetFileContent.h
+2026-02-23 09:59:40,425 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/PingPong/PingPongEnabled.h
+2026-02-23 09:59:40,774 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/ConnectionInitializationResult.h
+2026-02-23 09:59:40,912 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/CommandInterface.h
+2026-02-23 09:59:41,021 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Response.h
+2026-02-23 09:59:41,120 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=155, active_workers=19/20
+2026-02-23 09:59:41,294 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:41,478 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindIARMBus.cmake (ext=.cmake, size=1860)
+2026-02-23 09:59:41,607 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindSqliteSee.cmake (ext=.cmake, size=774)
+2026-02-23 09:59:41,878 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/README.md (ext=.md, size=94)
+2026-02-23 09:59:42,013 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsThreadRAII.h (ext=.h, size=1417)
+2026-02-23 09:59:42,247 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsConnections.h
+2026-02-23 09:59:42,310 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/WSEndpoint.h
+2026-02-23 09:59:42,372 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerTelemetryReporting.h (small file (2482 bytes))
+2026-02-23 09:59:42,396 - Knowledge - INFO - [LLM_CALL] Completed: StorageManagerImplementation.cpp:chunk1, Duration: 13640ms, PromptTokens: 5110, CompletionTokens: 671, Cost: $0.00078
+2026-02-23 09:59:42,491 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/ConnectionInitializationResult.h (ext=.h, size=1319)
+2026-02-23 09:59:42,554 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Response.cpp
+2026-02-23 09:59:42,705 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Response.h (ext=.h, size=1276)
+2026-02-23 09:59:42,963 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CMakeLists.txt
+2026-02-23 09:59:43,273 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGStreamerVideo.cmake (small file (2892 bytes))
+2026-02-23 09:59:43,404 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNEXUS.cmake (small file (2835 bytes))
+2026-02-23 09:59:43,581 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsCallsign.h
+2026-02-23 09:59:43,698 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsConnections.h (ext=.h, size=1748)
+2026-02-23 09:59:43,792 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Roles/SingleClientServer.h
+2026-02-23 09:59:44,232 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetrics.h (small file (2028 bytes))
+2026-02-23 09:59:44,232 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManagerImplementation.cpp
+2026-02-23 09:59:44,245 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsBIT.h
+2026-02-23 09:59:44,426 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Encryption/TlsEnabled.h
+2026-02-23 09:59:44,569 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Notification.cpp
+2026-02-23 09:59:44,749 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Notification.h
+2026-02-23 09:59:44,845 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindDL.cmake
+2026-02-23 09:59:45,080 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:45,261 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindAamp.cmake (small file (2167 bytes))
+2026-02-23 09:59:45,338 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsCallsign.h (ext=.h, size=1227)
+2026-02-23 09:59:45,405 - Knowledge - INFO - [LLM_CALL] Completed: RequestHandler.cpp:chunk1, Duration: 19733ms, PromptTokens: 16738, CompletionTokens: 1457, Cost: $0.00226
+2026-02-23 09:59:45,496 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/ContextUtils.h (small file (2584 bytes))
+2026-02-23 09:59:45,929 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsBIT.h (ext=.h, size=1312)
+2026-02-23 09:59:46,058 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Encryption/NoEncryption.h
+2026-02-23 09:59:46,223 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Notification.cpp (ext=.cpp, size=1518)
+2026-02-23 09:59:46,377 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Notification.h (ext=.h, size=1157)
+2026-02-23 09:59:46,615 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindAC.cmake
+2026-02-23 09:59:46,858 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGStreamerVideo.cmake
+2026-02-23 09:59:47,072 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsIarm.h (small file (2992 bytes))
+2026-02-23 09:59:47,140 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/RequestHandler.cpp
+2026-02-23 09:59:47,141 - Knowledge - INFO - [LLM_CALL] Completed: RDKWindowManager.h:chunk1, Duration: 13268ms, PromptTokens: 3056, CompletionTokens: 700, Cost: $0.00059
+2026-02-23 09:59:47,359 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsJsonRpc.h
+2026-02-23 09:59:47,438 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Encryption/NoEncryption.h (ext=.h, size=1649)
+2026-02-23 09:59:47,526 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Request.cpp
+2026-02-23 09:59:47,612 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Request.h
+2026-02-23 09:59:47,699 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindUdev.cmake
+2026-02-23 09:59:47,770 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindRDKStorageManager.cmake
+2026-02-23 09:59:48,067 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManager.h
+2026-02-23 09:59:48,086 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:48,093 - Knowledge - INFO - [LLM_CALL] Completed: RequestHandler.h:chunk1, Duration: 20134ms, PromptTokens: 2358, CompletionTokens: 1040, Cost: $0.00065
+2026-02-23 09:59:48,210 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSynchroIarm.hpp
+2026-02-23 09:59:48,320 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/BinaryInterface.h
+2026-02-23 09:59:48,511 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Request.cpp (ext=.cpp, size=1781)
+2026-02-23 09:59:48,612 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Request.h (ext=.h, size=1283)
+2026-02-23 09:59:48,740 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNopoll.cmake
+2026-02-23 09:59:48,871 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNXCLIENT.cmake
+2026-02-23 09:59:49,117 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindNEXUS.cmake
+2026-02-23 09:59:49,253 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/RequestHandler.h
+2026-02-23 09:59:49,408 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsProcess.h
+2026-02-23 09:59:49,578 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/BinaryInterface.h (ext=.h, size=1699)
+2026-02-23 09:59:49,781 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:49,822 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/frontpanel.cpp
+2026-02-23 09:59:49,911 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCTRLM.cmake
+2026-02-23 09:59:49,934 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 09:59:49,999 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/Findjsoncpp.cmake
+2026-02-23 09:59:50,125 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindTTS.cmake
+2026-02-23 09:59:50,512 - Knowledge - INFO - [LLM_CALL] Completed: FindGLIB.cmake:chunk1, Duration: 9099ms, PromptTokens: 3680, CompletionTokens: 59, Cost: $0.00039
+2026-02-23 09:59:50,525 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsString.h
+2026-02-23 09:59:50,739 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/RequestHandler.cpp
+2026-02-23 09:59:50,742 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Roles/Client.h (small file (2756 bytes))
+2026-02-23 09:59:50,860 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/cSettings.h
+2026-02-23 09:59:51,142 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsIarm.h
+2026-02-23 09:59:51,304 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindPlabels.cmake
+2026-02-23 09:59:51,575 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGLIB.cmake
+2026-02-23 09:59:51,581 - Knowledge - INFO - [LLM_CALL] Completed: AppManager.cpp:chunk1, Duration: 19413ms, PromptTokens: 3516, CompletionTokens: 402, Cost: $0.00051
+2026-02-23 09:59:51,715 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCEC.cmake
+2026-02-23 09:59:51,792 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/Module.h
+2026-02-23 09:59:52,301 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLOG_MILESTONE.h
+2026-02-23 09:59:52,302 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindIARMBus.cmake
+2026-02-23 09:59:52,515 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManager.cpp
+2026-02-23 09:59:52,727 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindDS.cmake
+2026-02-23 09:59:52,748 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManagerImplementation.h
+2026-02-23 09:59:52,761 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:52,904 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsgetRFCConfig.h
+2026-02-23 09:59:52,905 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:53,431 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindSqlite.cmake
+2026-02-23 09:59:53,734 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/RequestHandler.h
+2026-02-23 09:59:53,785 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindAamp.cmake
+2026-02-23 09:59:54,219 - Knowledge - INFO - [LLM_CALL] Completed: RDKWindowManagerImplementation.h:chunk1, Duration: 23664ms, PromptTokens: 4978, CompletionTokens: 1536, Cost: $0.00111
+2026-02-23 09:59:54,221 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsThreadRAII.h
+2026-02-23 09:59:54,228 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManager.h
+2026-02-23 09:59:54,263 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/README.md
+2026-02-23 09:59:54,274 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindSqliteSee.cmake
+2026-02-23 09:59:54,293 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGStreamer.cmake
+2026-02-23 09:59:54,572 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.h
+2026-02-23 09:59:54,589 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 289, Duration: 0ms
+2026-02-23 09:59:54,661 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsCallsign.h
+2026-02-23 09:59:54,774 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/CMakeLists.txt
+2026-02-23 09:59:54,945 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/Module.cpp
+2026-02-23 09:59:55,387 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 798ms
+2026-02-23 09:59:55,536 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindLMPLAYER.cmake
+2026-02-23 09:59:55,802 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManager.cpp
+2026-02-23 09:59:55,866 - Knowledge - INFO - Progress: 16.0% | Files: 41/256 | Rate: 0.95 files/sec | Queue: 145
+2026-02-23 09:59:56,029 - Knowledge - INFO - [LLM_CALL] Completed: RDKWindowManager.cpp:chunk1, Duration: 25378ms, PromptTokens: 3760, CompletionTokens: 603, Cost: $0.00062
+2026-02-23 09:59:56,325 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/StorageManagerImplementation.cpp
+2026-02-23 09:59:56,370 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManager.cpp
+2026-02-23 09:59:56,413 - Knowledge - INFO - [kw8] Queue=145, InProgress=0, PendingWorkers=20/20, Completed=42/256 (16.4%)
+2026-02-23 09:59:56,413 - Knowledge - INFO - [kw10] Queue=145, InProgress=0, PendingWorkers=20/20, Completed=42/256 (16.4%)
+2026-02-23 09:59:56,413 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindCurl.cmake
+2026-02-23 09:59:56,769 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=145, active_workers=20/20
+2026-02-23 09:59:56,854 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=145, active_workers=20/20
+2026-02-23 09:59:57,154 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/StorageManager/CHANGELOG.md
+2026-02-23 09:59:57,688 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 09:59:57,705 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 09:59:57,953 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.h
+2026-02-23 09:59:58,098 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsisValidInt.h
+2026-02-23 09:59:58,148 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 09:59:58,395 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsisValidInt.h (ext=.h, size=1601)
+2026-02-23 09:59:58,402 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindGLIB.cmake
+2026-02-23 09:59:58,402 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cov_build.sh
+2026-02-23 09:59:58,486 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLogging.h
+2026-02-23 09:59:58,676 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/ObjectUtils.h
+2026-02-23 09:59:58,818 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/test/README.md
+2026-02-23 09:59:58,832 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 289, Duration: 0ms
+2026-02-23 09:59:58,839 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindLibSoup.cmake
+2026-02-23 09:59:59,086 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsUUID.h
+2026-02-23 09:59:59,217 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilssyncPersistFile.h
+2026-02-23 09:59:59,387 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 555ms
+2026-02-23 09:59:59,551 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/test/RDKWMJsonL3Test.sh
+2026-02-23 09:59:59,635 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsUUID.h (ext=.h, size=1031)
+2026-02-23 09:59:59,747 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilssyncPersistFile.h (ext=.h, size=1541)
+2026-02-23 09:59:59,829 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/CommandInterface.h (small file (2143 bytes))
+2026-02-23 09:59:59,854 - Knowledge - INFO - Progress: 18.4% | Files: 47/256 | Rate: 0.98 files/sec | Queue: 135
+2026-02-23 09:59:59,855 - Knowledge - INFO - [LLM_CALL] Completed: RDKWindowManagerImplementation.cpp:chunk1, Duration: 23834ms, PromptTokens: 14836, CompletionTokens: 937, Cost: $0.00186
+2026-02-23 10:00:00,024 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsFirebolt.h
+2026-02-23 10:00:00,050 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/Module.h
+2026-02-23 10:00:00,128 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/StringUtils.h
+2026-02-23 10:00:00,248 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Response.cpp (small file (2421 bytes))
+2026-02-23 10:00:00,562 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/PluginInterfaceBuilder.h
+2026-02-23 10:00:00,580 - Knowledge - INFO - [kw11] Queue=135, InProgress=0, PendingWorkers=20/20, Completed=47/256 (18.4%)
+2026-02-23 10:00:00,731 - Knowledge - INFO - [kw1] Queue=135, InProgress=0, PendingWorkers=20/20, Completed=47/256 (18.4%)
+2026-02-23 10:00:00,731 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManager.h
+2026-02-23 10:00:00,731 - Knowledge - INFO - [kw14] Queue=135, InProgress=0, PendingWorkers=20/20, Completed=47/256 (18.4%)
+2026-02-23 10:00:00,750 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/StringUtils.h (ext=.h, size=1983)
+2026-02-23 10:00:00,957 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsInputValidator.h
+2026-02-23 10:00:01,048 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=135, active_workers=20/20
+2026-02-23 10:00:01,132 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=135, active_workers=20/20
+2026-02-23 10:00:01,288 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=135, active_workers=20/20
+2026-02-23 10:00:01,360 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/BaseEventDelegate.h
+2026-02-23 10:00:01,400 - Knowledge - INFO - [kw2] Queue=135, InProgress=0, PendingWorkers=20/20, Completed=47/256 (18.4%)
+2026-02-23 10:00:01,411 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/CMakeLists.txt
+2026-02-23 10:00:01,479 - Knowledge - INFO - [kw9] Queue=135, InProgress=0, PendingWorkers=20/20, Completed=47/256 (18.4%)
+2026-02-23 10:00:01,480 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:01,561 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:01,697 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:01,787 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:00:02,044 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:02,157 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=135, active_workers=20/20
+2026-02-23 10:00:02,359 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=135, active_workers=20/20
+2026-02-23 10:00:02,516 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLogging.h (small file (2365 bytes))
+2026-02-23 10:00:02,694 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSynchro.hpp
+2026-02-23 10:00:02,756 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsUnused.h
+2026-02-23 10:00:02,866 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/PowerManagerInterface.h
+2026-02-23 10:00:03,104 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:03,375 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:03,567 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLibraryLoader.h
+2026-02-23 10:00:03,719 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsUnused.h (ext=.h, size=750)
+2026-02-23 10:00:03,843 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/PowerManagerInterface.h (ext=.h, size=1006)
+2026-02-23 10:00:03,994 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManager.cpp
+2026-02-23 10:00:04,119 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerHttpClient.cpp
+2026-02-23 10:00:04,303 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsCStr.h
+2026-02-23 10:00:04,434 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/tptimer.h
+2026-02-23 10:00:04,644 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSearchRDKProfile.h
+2026-02-23 10:00:04,851 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/Module.h
+2026-02-23 10:00:05,024 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/Module.cpp
+2026-02-23 10:00:05,220 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsCStr.h (ext=.h, size=746)
+2026-02-23 10:00:05,278 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WsManager.h
+2026-02-23 10:00:05,386 - Knowledge - INFO - [kw3] Queue=110, InProgress=0, PendingWorkers=20/20, Completed=47/256 (18.4%)
+2026-02-23 10:00:05,433 - Knowledge - INFO - [LLM_CALL] Completed: TelemetryFilters.h:chunk1, Duration: 30763ms, PromptTokens: 2688, CompletionTokens: 135, Cost: $0.00032
+2026-02-23 10:00:05,462 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsJsonrpcDirectLink.h
+2026-02-23 10:00:05,716 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/Module.h (ext=.h, size=906)
+2026-02-23 10:00:05,784 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 10:00:05,903 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsController.h
+2026-02-23 10:00:06,072 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsFile.h
+2026-02-23 10:00:06,227 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=110, active_workers=20/20
+2026-02-23 10:00:06,367 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryFilters.h
+2026-02-23 10:00:06,381 - Knowledge - INFO - [LLM_CALL] Completed: AppManagerImplementation.cpp:chunk1, Duration: 28977ms, PromptTokens: 26438, CompletionTokens: 2078, Cost: $0.00347
+2026-02-23 10:00:06,462 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/frontpanel.h
+2026-02-23 10:00:06,552 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerImplementation.cpp
+2026-02-23 10:00:06,655 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerImplementation.h
+2026-02-23 10:00:06,761 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSocketLink.h
+2026-02-23 10:00:06,876 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsfileExists.h
+2026-02-23 10:00:07,105 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerImplementation.cpp
+2026-02-23 10:00:07,129 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:07,263 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerHttpClient.h
+2026-02-23 10:00:07,388 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/CMakeLists.txt
+2026-02-23 10:00:07,696 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/services.cmake
+2026-02-23 10:00:07,715 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:07,809 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsfileExists.h (ext=.h, size=880)
+2026-02-23 10:00:08,210 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_StorageManager.cpp
+2026-02-23 10:00:08,506 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:00:08,535 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/CMakeLists.txt (ext=.txt, size=2921)
+2026-02-23 10:00:08,710 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/CMakeLists.txt
+2026-02-23 10:00:09,377 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_StorageManager.cpp (ext=.cpp, size=44263)
+2026-02-23 10:00:09,636 - Knowledge - INFO - Worker kw2 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManager.h
+2026-02-23 10:00:09,713 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 10:00:09,790 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/CMakeLists.txt (ext=.txt, size=7438)
+2026-02-23 10:00:09,804 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSearchRDKProfile.h (small file (2043 bytes))
+2026-02-23 10:00:09,915 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_AppManager.cpp
+2026-02-23 10:00:10,450 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManager.cpp
+2026-02-23 10:00:11,209 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerImplementation.cpp
+2026-02-23 10:00:11,273 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_AppManager.cpp (ext=.cpp, size=142178)
+2026-02-23 10:00:11,502 - Knowledge - INFO - [LLM_CALL] Completed: TelemetryMetricsImplementation.cpp:chunk1, Duration: 31940ms, PromptTokens: 4596, CompletionTokens: 403, Cost: $0.00062
+2026-02-23 10:00:11,582 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/WSEndpoint.h (small file (2873 bytes))
+2026-02-23 10:00:11,663 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/Module.cpp
+2026-02-23 10:00:11,881 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_UtilsFile.cpp
+2026-02-23 10:00:12,017 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetricsImplementation.cpp
+2026-02-23 10:00:12,476 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerTelemetryReporting.h
+2026-02-23 10:00:13,013 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_UtilsFile.cpp (ext=.cpp, size=1934)
+2026-02-23 10:00:14,020 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetrics.h
+2026-02-23 10:00:14,223 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_PreinstallManager.cpp
+2026-02-23 10:00:14,559 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/Module.h
+2026-02-23 10:00:14,868 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_PreinstallManager.cpp (ext=.cpp, size=16727)
+2026-02-23 10:00:15,182 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_DownloadManager.cpp
+2026-02-23 10:00:15,688 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_DownloadManager.cpp (ext=.cpp, size=21308)
+2026-02-23 10:00:16,154 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:18,015 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsProcess.h (small file (2699 bytes))
+2026-02-23 10:00:18,803 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:00:18,900 - Knowledge - INFO - [LLM_CALL] Completed: JsonRpcInterface.h:chunk1, Duration: 29119ms, PromptTokens: 4562, CompletionTokens: 841, Cost: $0.00079
+2026-02-23 10:00:19,074 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_StorageManager.cpp
+2026-02-23 10:00:19,206 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/JsonRpcInterface.h
+2026-02-23 10:00:19,582 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_AppManager.cpp
+2026-02-23 10:00:19,782 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2026-02-23 10:00:19,853 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_UtilsFile.cpp
+2026-02-23 10:00:20,169 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 387ms
+2026-02-23 10:00:20,280 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_PreinstallManager.cpp
+2026-02-23 10:00:20,552 - Knowledge - INFO - Progress: 23.0% | Files: 60/256 | Rate: 0.87 files/sec | Queue: 105
+2026-02-23 10:00:20,761 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_DownloadManager.cpp
+2026-02-23 10:00:20,992 - Knowledge - INFO - [kw6] Queue=105, InProgress=0, PendingWorkers=20/20, Completed=62/256 (24.2%)
+2026-02-23 10:00:21,282 - Knowledge - INFO - [LLM_CALL] Completed: TlsEnabled.h:chunk1, Duration: 28731ms, PromptTokens: 4476, CompletionTokens: 592, Cost: $0.00068
+2026-02-23 10:00:21,441 - Knowledge - INFO - Batch sizing: calculated=5, max_allowed=10, queue=105, active_workers=20/20
+2026-02-23 10:00:21,688 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Encryption/TlsEnabled.h
+2026-02-23 10:00:21,716 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:00:21,913 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:22,051 - Knowledge - INFO - [LLM_CALL] Completed: PreinstallManager.h:chunk1, Duration: 29534ms, PromptTokens: 2380, CompletionTokens: 442, Cost: $0.00041
+2026-02-23 10:00:22,364 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/JsonRpcInterface.h
+2026-02-23 10:00:22,468 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_LifecycleManager.cpp
+2026-02-23 10:00:22,670 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManager.h
+2026-02-23 10:00:22,796 - Knowledge - INFO - [LLM_CALL] Completed: TelemetryMetrics.cpp:chunk1, Duration: 34711ms, PromptTokens: 2830, CompletionTokens: 497, Cost: $0.00048
+2026-02-23 10:00:22,882 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/CommandInterface.h
+2026-02-23 10:00:23,079 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_LifecycleManager.cpp (ext=.cpp, size=65501)
+2026-02-23 10:00:23,275 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetrics.cpp
+2026-02-23 10:00:23,630 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Response.cpp
+2026-02-23 10:00:23,736 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_PackageManager.cpp
+2026-02-23 10:00:24,360 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_PackageManager.cpp (ext=.cpp, size=71016)
+2026-02-23 10:00:24,436 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Notification.cpp
+2026-02-23 10:00:24,820 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_RunTimeManager.cpp
+2026-02-23 10:00:25,335 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Request.cpp
+2026-02-23 10:00:25,511 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2026-02-23 10:00:25,548 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_RunTimeManager.cpp (ext=.cpp, size=71750)
+2026-02-23 10:00:25,882 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:00:25,957 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 447ms
+2026-02-23 10:00:26,182 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/clang.cmake
+2026-02-23 10:00:26,306 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Roles/Client.h
+2026-02-23 10:00:26,536 - Knowledge - INFO - Progress: 28.1% | Files: 73/256 | Rate: 0.97 files/sec | Queue: 100
+2026-02-23 10:00:26,694 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/clang.cmake (ext=.cmake, size=1339)
+2026-02-23 10:00:27,261 - Knowledge - INFO - [LLM_CALL] Completed: PreinstallManagerImplementation.h:chunk1, Duration: 43015ms, PromptTokens: 3680, CompletionTokens: 628, Cost: $0.00062
+2026-02-23 10:00:27,304 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/ConnectionInitializationResult.h
+2026-02-23 10:00:27,334 - Knowledge - INFO - [kw3] Queue=100, InProgress=0, PendingWorkers=20/20, Completed=74/256 (28.9%)
+2026-02-23 10:00:27,397 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/gcc-with-coverage.cmake
+2026-02-23 10:00:27,608 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerImplementation.h
+2026-02-23 10:00:27,874 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 10:00:27,997 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=100, active_workers=20/20
+2026-02-23 10:00:28,099 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Encryption/TlsEnabled.h
+2026-02-23 10:00:28,202 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/gcc-with-coverage.cmake (ext=.cmake, size=756)
+2026-02-23 10:00:28,239 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLibraryLoader.h (small file (2537 bytes))
+2026-02-23 10:00:28,335 - Knowledge - INFO - [LLM_CALL] Completed: PreinstallManager.cpp:chunk1, Duration: 38568ms, PromptTokens: 3652, CompletionTokens: 842, Cost: $0.00070
+2026-02-23 10:00:28,567 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryFilters.h
+2026-02-23 10:00:28,920 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Encryption/NoEncryption.h
+2026-02-23 10:00:29,075 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:29,279 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManager.cpp
+2026-02-23 10:00:29,299 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:00:29,481 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetricsImplementation.h
+2026-02-23 10:00:29,586 - Knowledge - INFO - [kw18] Queue=96, InProgress=0, PendingWorkers=20/20, Completed=77/256 (30.1%)
+2026-02-23 10:00:29,626 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/CommunicationInterface/BinaryInterface.h
+2026-02-23 10:00:29,740 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:00:30,117 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/CMakeLists.txt
+2026-02-23 10:00:30,325 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/CMakeLists.txt
+2026-02-23 10:00:30,438 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:00:30,505 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=96, active_workers=20/20
+2026-02-23 10:00:30,884 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/CMakeLists.txt
+2026-02-23 10:00:31,102 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/CMakeLists.txt (ext=.txt, size=2632)
+2026-02-23 10:00:31,382 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetricsImplementation.cpp
+2026-02-23 10:00:31,523 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_LifecycleManager.cpp
+2026-02-23 10:00:32,173 - Knowledge - INFO - [LLM_CALL] Completed: UtilsgetFileContent.h:chunk1, Duration: 31722ms, PromptTokens: 5186, CompletionTokens: 513, Cost: $0.00072
+2026-02-23 10:00:32,185 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/tests/AppManager_L2Test.cpp
+2026-02-23 10:00:32,577 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerImplementation.h
+2026-02-23 10:00:32,618 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/TelemetryMetrics.cpp
+2026-02-23 10:00:32,723 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_PackageManager.cpp
+2026-02-23 10:00:32,889 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsgetFileContent.h
+2026-02-23 10:00:32,935 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:00:33,112 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/tests/AppManager_L2Test.cpp (ext=.cpp, size=75598)
+2026-02-23 10:00:34,019 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/TelemetryMetrics/Module.cpp
+2026-02-23 10:00:34,022 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/tests/test_RunTimeManager.cpp
+2026-02-23 10:00:34,054 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/Module.cpp
+2026-02-23 10:00:34,406 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/CopilotFiles/l1_tests.instructions.md
+2026-02-23 10:00:34,615 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/tests/StorageManager_L2Test.cpp
+2026-02-23 10:00:34,785 - Knowledge - INFO - [LLM_CALL] Completed: AppManagerImplementation.h:chunk1, Duration: 54653ms, PromptTokens: 5702, CompletionTokens: 1439, Cost: $0.00115
+2026-02-23 10:00:35,259 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/CopilotFiles/l1_tests.instructions.md (ext=.md, size=5483)
+2026-02-23 10:00:35,509 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/tests/StorageManager_L2Test.cpp (ext=.cpp, size=41131)
+2026-02-23 10:00:35,593 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/clang.cmake
+2026-02-23 10:00:35,639 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerImplementation.h
+2026-02-23 10:00:35,677 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManager.h
+2026-02-23 10:00:35,721 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/README.md
+2026-02-23 10:00:35,845 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/CopilotFiles/copilot-instructions-mock.md
+2026-02-23 10:00:36,182 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2026-02-23 10:00:36,200 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/gcc-with-coverage.cmake
+2026-02-23 10:00:36,387 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/README.md
+2026-02-23 10:00:36,605 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/README.md (ext=.md, size=4041)
+2026-02-23 10:00:36,724 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/CopilotFiles/copilot-instructions-mock.md (ext=.md, size=19240)
+2026-02-23 10:00:36,845 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 663ms
+2026-02-23 10:00:37,559 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/resources/oci-base-spec.json
+2026-02-23 10:00:37,688 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:00:37,718 - Knowledge - INFO - Progress: 32.8% | Files: 84/256 | Rate: 0.99 files/sec | Queue: 92
+2026-02-23 10:00:37,923 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/resources/oci-base-spec.json (ext=.json, size=5663)
+2026-02-23 10:00:38,308 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateHandler.cpp
+2026-02-23 10:00:38,862 - Knowledge - INFO - [LLM_CALL] Completed: cSettings.h:chunk1, Duration: 36294ms, PromptTokens: 3596, CompletionTokens: 434, Cost: $0.00053
+2026-02-23 10:00:39,109 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/cSettings.h
+2026-02-23 10:00:40,137 - Knowledge - INFO - [kw17] Queue=92, InProgress=0, PendingWorkers=20/20, Completed=86/256 (33.6%)
+2026-02-23 10:00:40,543 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=92, active_workers=20/20
+2026-02-23 10:00:41,277 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:00:41,625 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/CMakeLists.txt
+2026-02-23 10:00:41,771 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsFile.h (small file (2625 bytes))
+2026-02-23 10:00:42,123 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerHttpClient.h (small file (2593 bytes))
+2026-02-23 10:00:42,220 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:42,771 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:00:43,202 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionHandler.h
+2026-02-23 10:00:43,485 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/tests/AppManager_L2Test.cpp
+2026-02-23 10:00:43,642 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionHandler.h (ext=.h, size=1484)
+2026-02-23 10:00:43,862 - Knowledge - INFO - [LLM_CALL] Completed: AppManagerTelemetryReporting.cpp:chunk1, Duration: 72893ms, PromptTokens: 5110, CompletionTokens: 756, Cost: $0.00081
+2026-02-23 10:00:44,184 - Knowledge - INFO - [kw7] Queue=88, InProgress=0, PendingWorkers=20/20, Completed=88/256 (34.4%)
+2026-02-23 10:00:44,243 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L2Tests/tests/StorageManager_L2Test.cpp
+2026-02-23 10:00:44,397 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RequestHandler.cpp
+2026-02-23 10:00:44,612 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerTelemetryReporting.cpp
+2026-02-23 10:00:44,751 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=88, active_workers=20/20
+2026-02-23 10:00:44,959 - Knowledge - INFO - [kw6] Queue=88, InProgress=0, PendingWorkers=20/20, Completed=88/256 (34.4%)
+2026-02-23 10:00:44,983 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/CopilotFiles/copilot-instructions-mock.md
+2026-02-23 10:00:45,123 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/Module.h
+2026-02-23 10:00:45,572 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:00:45,719 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=88, active_workers=20/20
+2026-02-23 10:00:45,846 - Knowledge - INFO - [kw13] Queue=84, InProgress=0, PendingWorkers=20/20, Completed=88/256 (34.4%)
+2026-02-23 10:00:46,460 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/Module.h (ext=.h, size=880)
+2026-02-23 10:00:46,805 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerImplementation.cpp
+2026-02-23 10:00:47,227 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:00:47,287 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=84, active_workers=20/20
+2026-02-23 10:00:47,655 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManager.cpp
+2026-02-23 10:00:47,920 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/WindowManagerHandler.cpp
+2026-02-23 10:00:48,089 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerTelemetryReporting.h
+2026-02-23 10:00:48,235 - Knowledge - INFO - [LLM_CALL] Completed: StreamJSONOneShot.h:chunk1, Duration: 58956ms, PromptTokens: 4628, CompletionTokens: 905, Cost: $0.00082
+2026-02-23 10:00:48,884 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/State.cpp
+2026-02-23 10:00:49,155 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RuntimeManagerHandler.cpp
+2026-02-23 10:00:49,504 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/StreamJSONOneShot.h
+2026-02-23 10:00:49,581 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:00:49,582 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:00:49,699 - Knowledge - INFO - [LLM_CALL] Completed: SingleClientServer.h:chunk1, Duration: 37216ms, PromptTokens: 2134, CompletionTokens: 343, Cost: $0.00035
+2026-02-23 10:00:49,955 - Knowledge - INFO - Worker kw7 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/ApplicationContext.cpp
+2026-02-23 10:00:50,014 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/CMakeLists.txt
+2026-02-23 10:00:51,113 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerTelemetryReporting.cpp
+2026-02-23 10:00:51,269 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Roles/SingleClientServer.h
+2026-02-23 10:00:51,340 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:51,732 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/CMakeLists.txt (ext=.txt, size=3121)
+2026-02-23 10:00:51,887 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateHandler.h
+2026-02-23 10:00:51,979 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 290, Duration: 0ms
+2026-02-23 10:00:52,337 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManager.h
+2026-02-23 10:00:52,676 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RequestHandler.h
+2026-02-23 10:00:52,873 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 895ms
+2026-02-23 10:00:53,314 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerTelemetryReporting.h (small file (2280 bytes))
+2026-02-23 10:00:53,324 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/README.md
+2026-02-23 10:00:53,357 - Knowledge - INFO - Progress: 35.2% | Files: 91/256 | Rate: 0.90 files/sec | Queue: 76
+2026-02-23 10:00:53,990 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:00:54,147 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/README.md (ext=.md, size=146)
+2026-02-23 10:00:54,233 - Knowledge - INFO - [kw3] Queue=76, InProgress=0, PendingWorkers=20/20, Completed=93/256 (36.3%)
+2026-02-23 10:00:54,515 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/ContextUtils.h
+2026-02-23 10:00:54,798 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=76, active_workers=20/20
+2026-02-23 10:00:55,005 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/StreamJSONOneShot.h
+2026-02-23 10:00:55,255 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:00:55,442 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsTelemetry.h
+2026-02-23 10:00:55,736 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:00:55,821 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RuntimeManagerHandler.h
+2026-02-23 10:00:56,028 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsgetFileContent.h
+2026-02-23 10:00:56,665 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionRequest.h
+2026-02-23 10:00:56,921 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsConnections.h
+2026-02-23 10:00:57,125 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionRequest.h (ext=.h, size=676)
+2026-02-23 10:00:57,877 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionHandler.cpp
+2026-02-23 10:00:58,808 - Knowledge - INFO - Worker kw3 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerImplementation.h
+2026-02-23 10:01:05,300 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleInterfaceConnector.cpp:chunk1, Duration: 75993ms, PromptTokens: 19162, CompletionTokens: 1185, Cost: $0.00239
+2026-02-23 10:01:05,861 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/LifecycleInterfaceConnector.cpp
+2026-02-23 10:01:05,867 - Knowledge - INFO - [kw15] Queue=72, InProgress=0, PendingWorkers=20/20, Completed=93/256 (36.3%)
+2026-02-23 10:01:05,935 - Knowledge - INFO - [LLM_CALL] Completed: PingPongEnabled.h:chunk1, Duration: 69075ms, PromptTokens: 3046, CompletionTokens: 567, Cost: $0.00053
+2026-02-23 10:01:06,425 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=72, active_workers=20/20
+2026-02-23 10:01:06,579 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/PingPong/PingPongEnabled.h
+2026-02-23 10:01:06,849 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:01:07,477 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/WindowManagerHandler.h
+2026-02-23 10:01:07,647 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateHandler.h (small file (2544 bytes))
+2026-02-23 10:01:07,966 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/Module.cpp
+2026-02-23 10:01:08,377 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 10:01:08,580 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RequestHandler.h (small file (2292 bytes))
+2026-02-23 10:01:09,606 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/CHANGELOG.md
+2026-02-23 10:01:09,930 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:01:10,272 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/CHANGELOG.md (ext=.md, size=1015)
+2026-02-23 10:01:10,998 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/State.h
+2026-02-23 10:01:11,076 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:01:12,201 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/WindowManagerHandler.h (small file (2919 bytes))
+2026-02-23 10:01:13,315 - Knowledge - INFO - [LLM_CALL] Completed: ObjectUtils.h:chunk1, Duration: 70291ms, PromptTokens: 2258, CompletionTokens: 513, Cost: $0.00043
+2026-02-23 10:01:13,598 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/ObjectUtils.h
+2026-02-23 10:01:15,098 - Knowledge - INFO - [LLM_CALL] Completed: UtilsJsonRpc.h:chunk1, Duration: 82563ms, PromptTokens: 3888, CompletionTokens: 385, Cost: $0.00054
+2026-02-23 10:01:15,639 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsJsonRpc.h
+2026-02-23 10:01:16,197 - Knowledge - INFO - [LLM_CALL] Completed: tptimer.h:chunk1, Duration: 66973ms, PromptTokens: 2256, CompletionTokens: 495, Cost: $0.00042
+2026-02-23 10:01:16,660 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/tptimer.h
+2026-02-23 10:01:17,380 - Knowledge - INFO - [LLM_CALL] Completed: frontpanel.cpp:chunk1, Duration: 84802ms, PromptTokens: 11008, CompletionTokens: 1317, Cost: $0.00163
+2026-02-23 10:01:17,942 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/frontpanel.cpp
+2026-02-23 10:01:19,733 - Knowledge - INFO - [LLM_CALL] Completed: BaseEventDelegate.h:chunk1, Duration: 67163ms, PromptTokens: 4188, CompletionTokens: 621, Cost: $0.00067
+2026-02-23 10:01:20,339 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/BaseEventDelegate.h
+2026-02-23 10:01:20,456 - Knowledge - INFO - [LLM_CALL] Completed: DownloadManagerHttpClient.cpp:chunk1, Duration: 69614ms, PromptTokens: 2916, CompletionTokens: 421, Cost: $0.00046
+2026-02-23 10:01:20,683 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:01:21,664 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerHttpClient.cpp
+2026-02-23 10:01:23,560 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:01:23,867 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Response.h
+2026-02-23 10:01:24,400 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Notification.h
+2026-02-23 10:01:24,571 - Knowledge - INFO - [LLM_CALL] Completed: UtilsSynchroIarm.hpp:chunk1, Duration: 80967ms, PromptTokens: 2512, CompletionTokens: 376, Cost: $0.00040
+2026-02-23 10:01:24,725 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/JsonRpc/Request.h
+2026-02-23 10:01:25,117 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSynchroIarm.hpp
+2026-02-23 10:01:25,130 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:01:25,733 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/frontpanel.cpp
+2026-02-23 10:01:26,378 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsisValidInt.h
+2026-02-23 10:01:26,510 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/cSettings.h
+2026-02-23 10:01:26,611 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:01:26,950 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/ObjectUtils.h
+2026-02-23 10:01:28,527 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilssyncPersistFile.h
+2026-02-23 10:01:28,696 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:01:30,213 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/StringUtils.h
+2026-02-23 10:01:30,840 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/BaseEventDelegate.h
+2026-02-23 10:01:31,017 - Knowledge - INFO - [LLM_CALL] Completed: StateHandler.cpp:chunk1, Duration: 51907ms, PromptTokens: 7056, CompletionTokens: 769, Cost: $0.00101
+2026-02-23 10:01:32,161 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:01:32,218 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateHandler.cpp
+2026-02-23 10:01:36,019 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:01:36,753 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/CopilotFiles/l1_tests.instructions.md
+2026-02-23 10:01:38,684 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/README.md
+2026-02-23 10:01:38,747 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 293, Duration: 0ms
+2026-02-23 10:01:39,015 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/resources/oci-base-spec.json
+2026-02-23 10:01:39,603 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 856ms
+2026-02-23 10:01:40,220 - Knowledge - INFO - Progress: 41.8% | Files: 107/256 | Rate: 0.73 files/sec | Queue: 68
+2026-02-23 10:01:40,244 - Knowledge - INFO - [LLM_CALL] Completed: UtilsString.h:chunk1, Duration: 81750ms, PromptTokens: 4408, CompletionTokens: 762, Cost: $0.00075
+2026-02-23 10:01:40,506 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateHandler.cpp
+2026-02-23 10:01:40,602 - Knowledge - INFO - [kw19] Queue=68, InProgress=0, PendingWorkers=20/20, Completed=107/256 (41.8%)
+2026-02-23 10:01:41,360 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsString.h
+2026-02-23 10:01:41,434 - Knowledge - INFO - [LLM_CALL] Completed: WSEndpoint.cpp:chunk1, Duration: 114294ms, PromptTokens: 5204, CompletionTokens: 869, Cost: $0.00087
+2026-02-23 10:01:42,453 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=68, active_workers=20/20
+2026-02-23 10:01:43,967 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/WSEndpoint.cpp
+2026-02-23 10:01:44,124 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleInterfaceConnector.h:chunk1, Duration: 126720ms, PromptTokens: 3012, CompletionTokens: 899, Cost: $0.00066
+2026-02-23 10:01:44,242 - Knowledge - INFO - [kw8] Queue=68, InProgress=0, PendingWorkers=20/20, Completed=107/256 (41.8%)
+2026-02-23 10:01:45,493 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/LifecycleInterfaceConnector.h
+2026-02-23 10:01:45,573 - Knowledge - INFO - [LLM_CALL] Completed: UtilsController.h:chunk1, Duration: 76243ms, PromptTokens: 4042, CompletionTokens: 642, Cost: $0.00066
+2026-02-23 10:01:45,875 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=68, active_workers=20/20
+2026-02-23 10:01:46,574 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsController.h
+2026-02-23 10:01:46,709 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleManager.h:chunk1, Duration: 42289ms, PromptTokens: 2452, CompletionTokens: 432, Cost: $0.00042
+2026-02-23 10:01:47,296 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManager.h
+2026-02-23 10:01:47,338 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:01:48,271 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/ApplicationContext.h
+2026-02-23 10:01:48,500 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:01:48,975 - Knowledge - INFO - [LLM_CALL] Completed: UtilsSynchro.hpp:chunk1, Duration: 99978ms, PromptTokens: 2894, CompletionTokens: 461, Cost: $0.00047
+2026-02-23 10:01:49,060 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/IEventHandler.h
+2026-02-23 10:01:49,725 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/CMakeLists.txt
+2026-02-23 10:01:50,114 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSynchro.hpp
+2026-02-23 10:01:50,245 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleManagerTelemetryReporting.cpp:chunk1, Duration: 55471ms, PromptTokens: 4054, CompletionTokens: 658, Cost: $0.00067
+2026-02-23 10:01:50,662 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/IEventHandler.h (ext=.h, size=1207)
+2026-02-23 10:01:51,140 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/CMakeLists.txt (ext=.txt, size=1404)
+2026-02-23 10:01:51,550 - Knowledge - WARNING - Timeout processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSocketLink.h after 90s - using fallback metadata
+2026-02-23 10:01:51,986 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerTelemetryReporting.cpp
+2026-02-23 10:01:52,156 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/Module.h
+2026-02-23 10:01:52,216 - Knowledge - INFO - [LLM_CALL] Completed: AppManager.h:chunk1, Duration: 130133ms, PromptTokens: 2884, CompletionTokens: 555, Cost: $0.00051
+2026-02-23 10:01:52,296 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/WebBridge.h
+2026-02-23 10:01:53,895 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/Module.h (ext=.h, size=860)
+2026-02-23 10:01:54,413 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManager.h
+2026-02-23 10:01:54,717 - Knowledge - INFO - [LLM_CALL] Completed: RequestHandler.cpp:chunk1, Duration: 65039ms, PromptTokens: 2508, CompletionTokens: 764, Cost: $0.00056
+2026-02-23 10:01:54,811 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeSDK.js
+2026-02-23 10:01:54,970 - Knowledge - INFO - Worker kw19 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/WebBridge.cpp
+2026-02-23 10:01:55,811 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RequestHandler.cpp
+2026-02-23 10:01:56,165 - Knowledge - INFO - [LLM_CALL] Completed: DownloadManager.h:chunk1, Duration: 75290ms, PromptTokens: 2324, CompletionTokens: 395, Cost: $0.00039
+2026-02-23 10:01:56,347 - Knowledge - INFO - Worker kw8 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/calc_server.html
+2026-02-23 10:01:56,661 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManager.h
+2026-02-23 10:01:56,680 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 293, Duration: 835ms
+2026-02-23 10:01:57,443 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/calc_server.html (ext=.html, size=1241)
+2026-02-23 10:01:57,815 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 3348ms
+2026-02-23 10:01:58,307 - Knowledge - INFO - Progress: 45.7% | Files: 123/256 | Rate: 0.75 files/sec | Queue: 60
+2026-02-23 10:01:58,490 - Knowledge - INFO - [LLM_CALL] Completed: State.h:chunk1, Duration: 45467ms, PromptTokens: 2340, CompletionTokens: 628, Cost: $0.00049
+2026-02-23 10:01:58,810 - Knowledge - INFO - [kw18] Queue=60, InProgress=0, PendingWorkers=20/20, Completed=123/256 (48.0%)
+2026-02-23 10:01:58,965 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/State.h
+2026-02-23 10:01:59,355 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:01:59,423 - Knowledge - INFO - [LLM_CALL] Completed: frontpanel.h:chunk1, Duration: 93925ms, PromptTokens: 2496, CompletionTokens: 923, Cost: $0.00062
+2026-02-23 10:01:59,466 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=60, active_workers=20/20
+2026-02-23 10:02:00,165 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsBIT.h
+2026-02-23 10:02:00,316 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/frontpanel.h
+2026-02-23 10:02:00,331 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:00,351 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:00,588 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:02:00,666 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsJsonRpc.h
+2026-02-23 10:02:01,056 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerTelemetryReporting.cpp
+2026-02-23 10:02:01,256 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/WSEndpoint.cpp
+2026-02-23 10:02:01,362 - Knowledge - WARNING - Timeout processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerImplementation.cpp after 90s - using fallback metadata
+2026-02-23 10:02:01,466 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:01,651 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 10:02:01,652 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeClient.js
+2026-02-23 10:02:01,783 - Knowledge - INFO - [LLM_CALL] Completed: UtilsJsonrpcDirectLink.h:chunk1, Duration: 110799ms, PromptTokens: 3236, CompletionTokens: 484, Cost: $0.00052
+2026-02-23 10:02:02,019 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSynchroIarm.hpp
+2026-02-23 10:02:02,247 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateHandler.h
+2026-02-23 10:02:02,495 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/PingPong/PingPongDisabled.h
+2026-02-23 10:02:03,209 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSynchro.hpp
+2026-02-23 10:02:03,505 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/Module.h
+2026-02-23 10:02:03,631 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeClient.js (ext=.js, size=1120)
+2026-02-23 10:02:03,773 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsJsonrpcDirectLink.h
+2026-02-23 10:02:03,784 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:03,885 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsProcess.h
+2026-02-23 10:02:04,009 - Knowledge - INFO - [LLM_CALL] Completed: StateTransitionHandler.cpp:chunk1, Duration: 54124ms, PromptTokens: 2250, CompletionTokens: 355, Cost: $0.00037
+2026-02-23 10:02:04,017 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RequestHandler.h
+2026-02-23 10:02:04,187 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/PingPong/PingPongEnabled.h
+2026-02-23 10:02:04,299 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLibraryLoader.h
+2026-02-23 10:02:04,461 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerTelemetryReporting.cpp
+2026-02-23 10:02:04,663 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeServer.js
+2026-02-23 10:02:04,978 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/WindowManagerHandler.h
+2026-02-23 10:02:05,297 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsString.h
+2026-02-23 10:02:05,480 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionHandler.cpp
+2026-02-23 10:02:05,516 - Knowledge - INFO - [LLM_CALL] Completed: RDKWindowManagerImplementation.cpp:chunk2, Duration: 125035ms, PromptTokens: 17164, CompletionTokens: 2078, Cost: $0.00255
+2026-02-23 10:02:05,672 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/README.md
+2026-02-23 10:02:05,916 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/WSEndpoint.h
+2026-02-23 10:02:06,101 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsCStr.h
+2026-02-23 10:02:06,219 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/LifecycleInterfaceConnector.h
+2026-02-23 10:02:06,444 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeServer.js (ext=.js, size=1500)
+2026-02-23 10:02:06,582 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/Module.cpp
+2026-02-23 10:02:06,962 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:07,233 - Knowledge - INFO - [LLM_CALL] Completed: DownloadManagerImplementation.cpp:chunk1, Duration: 96831ms, PromptTokens: 9976, CompletionTokens: 837, Cost: $0.00133
+2026-02-23 10:02:07,250 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:07,971 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/Module.cpp
+2026-02-23 10:02:08,385 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerImplementation.cpp
+2026-02-23 10:02:08,418 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSockets/Roles/SingleClientServer.h
+2026-02-23 10:02:08,430 - Knowledge - INFO - [LLM_CALL] Completed: services.cmake:chunk1, Duration: 83793ms, PromptTokens: 3198, CompletionTokens: 281, Cost: $0.00043
+2026-02-23 10:02:08,456 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManager.h
+2026-02-23 10:02:08,764 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/Module.cpp (ext=.cpp, size=780)
+2026-02-23 10:02:08,988 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsController.h
+2026-02-23 10:02:09,315 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/services.cmake
+2026-02-23 10:02:09,320 - Knowledge - INFO - [LLM_CALL] Completed: WsManager.h:chunk1, Duration: 104884ms, PromptTokens: 10460, CompletionTokens: 1451, Cost: $0.00163
+2026-02-23 10:02:09,384 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/CHANGELOG.md
+2026-02-23 10:02:09,541 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/CHANGELOG.md
+2026-02-23 10:02:09,974 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WsManager.h
+2026-02-23 10:02:09,985 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:09,993 - Knowledge - INFO - [LLM_CALL] Completed: RuntimeManagerHandler.cpp:chunk1, Duration: 76173ms, PromptTokens: 4988, CompletionTokens: 790, Cost: $0.00081
+2026-02-23 10:02:10,244 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/CMakeLists.txt
+2026-02-23 10:02:10,460 - Knowledge - WARNING - Timeout processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.cpp after 90s - using fallback metadata
+2026-02-23 10:02:10,482 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/CHANGELOG.md (ext=.md, size=1015)
+2026-02-23 10:02:10,824 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/cmake/FindBCM_HOST.cmake
+2026-02-23 10:02:11,217 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RuntimeManagerHandler.cpp
+2026-02-23 10:02:11,255 - Knowledge - INFO - [LLM_CALL] Completed: UtilsInputValidator.h:chunk1, Duration: 93362ms, PromptTokens: 4870, CompletionTokens: 611, Cost: $0.00073
+2026-02-23 10:02:11,521 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/State.h
+2026-02-23 10:02:11,534 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WebSocketLink.h
+2026-02-23 10:02:11,575 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/LifecycleInterfaceConnector.cpp
+2026-02-23 10:02:11,824 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:02:12,648 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsInputValidator.h
+2026-02-23 10:02:12,661 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleManager.cpp:chunk1, Duration: 73162ms, PromptTokens: 2970, CompletionTokens: 639, Cost: $0.00055
+2026-02-23 10:02:13,040 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerPlugin.json
+2026-02-23 10:02:13,499 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManager.cpp
+2026-02-23 10:02:13,512 - Knowledge - INFO - [LLM_CALL] Completed: RuntimeManagerHandler.h:chunk1, Duration: 74121ms, PromptTokens: 2230, CompletionTokens: 713, Cost: $0.00051
+2026-02-23 10:02:13,955 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RuntimeManagerHandler.h
+2026-02-23 10:02:14,034 - Knowledge - INFO - [LLM_CALL] Completed: DownloadManagerImplementation.h:chunk1, Duration: 102155ms, PromptTokens: 3330, CompletionTokens: 859, Cost: $0.00068
+2026-02-23 10:02:14,402 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerImplementation.h
+2026-02-23 10:02:14,430 - Knowledge - INFO - [LLM_CALL] Completed: DownloadManager.cpp:chunk1, Duration: 123853ms, PromptTokens: 2718, CompletionTokens: 616, Cost: $0.00052
+2026-02-23 10:02:14,760 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManager.cpp
+2026-02-23 10:02:14,772 - Knowledge - INFO - [LLM_CALL] Completed: PluginInterfaceBuilder.h:chunk1, Duration: 112101ms, PromptTokens: 3242, CompletionTokens: 555, Cost: $0.00055
+2026-02-23 10:02:14,903 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManagerImplementation.cpp
+2026-02-23 10:02:15,148 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/PluginInterfaceBuilder.h
+2026-02-23 10:02:15,651 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 292, Duration: 0ms
+2026-02-23 10:02:15,935 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 284ms
+2026-02-23 10:02:16,217 - Knowledge - WARNING - Timeout processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsFirebolt.h after 90s - using fallback metadata
+2026-02-23 10:02:16,245 - Knowledge - INFO - Progress: 59.0% | Files: 151/256 | Rate: 0.82 files/sec | Queue: 56
+2026-02-23 10:02:16,370 - Knowledge - INFO - [LLM_CALL] Completed: State.cpp:chunk1, Duration: 57398ms, PromptTokens: 4032, CompletionTokens: 874, Cost: $0.00075
+2026-02-23 10:02:16,743 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/State.cpp
+2026-02-23 10:02:17,756 - Knowledge - INFO - [kw20] Queue=56, InProgress=0, PendingWorkers=20/20, Completed=160/256 (62.5%)
+2026-02-23 10:02:17,794 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/Module.h
+2026-02-23 10:02:17,811 - Knowledge - INFO - [kw13] Queue=56, InProgress=0, PendingWorkers=20/20, Completed=161/256 (62.9%)
+2026-02-23 10:02:17,817 - Knowledge - INFO - [kw16] Queue=56, InProgress=0, PendingWorkers=20/20, Completed=161/256 (62.9%)
+2026-02-23 10:02:18,056 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=56, active_workers=20/20
+2026-02-23 10:02:18,073 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:18,214 - Knowledge - INFO - [LLM_CALL] Completed: WindowManagerHandler.cpp:chunk1, Duration: 68190ms, PromptTokens: 2716, CompletionTokens: 586, Cost: $0.00051
+2026-02-23 10:02:18,323 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=56, active_workers=20/20
+2026-02-23 10:02:18,445 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=56, active_workers=20/20
+2026-02-23 10:02:18,709 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/PowerManagerInterface.h
+2026-02-23 10:02:18,803 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/WindowManagerHandler.cpp
+2026-02-23 10:02:18,915 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:18,925 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PreinstallManager/PreinstallManager.cpp
+2026-02-23 10:02:18,949 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:18,970 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 293, Duration: 0ms
+2026-02-23 10:02:19,469 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeClient.js
+2026-02-23 10:02:19,715 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsSearchRDKProfile.h
+2026-02-23 10:02:19,770 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerHttpClient.cpp
+2026-02-23 10:02:20,040 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:20,054 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:20,054 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:02:20,055 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:20,118 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1148ms
+2026-02-23 10:02:20,548 - Knowledge - INFO - [kw11] Queue=44, InProgress=0, PendingWorkers=20/20, Completed=178/256 (69.5%)
+2026-02-23 10:02:20,549 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerTelemetryReporting.h
+2026-02-23 10:02:20,618 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeServer.js
+2026-02-23 10:02:20,626 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsJsonrpcDirectLink.h
+2026-02-23 10:02:20,650 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/Module.cpp
+2026-02-23 10:02:20,733 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/HttpClient.cpp
+2026-02-23 10:02:20,851 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManagerImplementation.cpp
+2026-02-23 10:02:21,078 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManager.h
+2026-02-23 10:02:21,165 - Knowledge - INFO - Progress: 68.0% | Files: 180/256 | Rate: 0.96 files/sec | Queue: 44
+2026-02-23 10:02:21,203 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:21,279 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:21,287 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=44, active_workers=20/20
+2026-02-23 10:02:21,329 - Knowledge - INFO - Processing batch of 6 files
+2026-02-23 10:02:21,403 - Knowledge - INFO - [kw5] Queue=44, InProgress=0, PendingWorkers=20/20, Completed=182/256 (71.1%)
+2026-02-23 10:02:21,430 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RuntimeManagerHandler.cpp
+2026-02-23 10:02:21,499 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:21,842 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/Module.cpp
+2026-02-23 10:02:21,893 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/frontpanel.h
+2026-02-23 10:02:21,907 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerImplementation.h
+2026-02-23 10:02:22,064 - Knowledge - INFO - Processing batch of 5 files
+2026-02-23 10:02:22,083 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManager.cpp
+2026-02-23 10:02:22,330 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/cmake/FindCurl.cmake
+2026-02-23 10:02:22,411 - Knowledge - INFO - [LLM_CALL] Completed: WebBridge.cpp:chunk1, Duration: 18479ms, PromptTokens: 6202, CompletionTokens: 724, Cost: $0.00091
+2026-02-23 10:02:22,447 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManagerImplementation.h
+2026-02-23 10:02:22,539 - Knowledge - INFO - [kw15] Queue=44, InProgress=0, PendingWorkers=20/20, Completed=184/256 (71.9%)
+2026-02-23 10:02:22,683 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionHandler.h
+2026-02-23 10:02:22,802 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsUnused.h
+2026-02-23 10:02:23,044 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManager.cpp
+2026-02-23 10:02:23,264 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=44, active_workers=20/20
+2026-02-23 10:02:23,395 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/CMakeLists.txt
+2026-02-23 10:02:23,563 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManager.cpp
+2026-02-23 10:02:23,767 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/CHANGELOG.md
+2026-02-23 10:02:23,943 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerHttpClient.h
+2026-02-23 10:02:24,132 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/services.cmake
+2026-02-23 10:02:24,223 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsLogging.h
+2026-02-23 10:02:24,348 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/Module.h
+2026-02-23 10:02:24,456 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/cmake/FindCurl.cmake (ext=.cmake, size=816)
+2026-02-23 10:02:24,549 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/WebBridge.cpp
+2026-02-23 10:02:24,576 - Knowledge - INFO - [LLM_CALL] Completed: WebBridge.h:chunk1, Duration: 25209ms, PromptTokens: 5712, CompletionTokens: 784, Cost: $0.00088
+2026-02-23 10:02:24,698 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/Module.cpp
+2026-02-23 10:02:24,767 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=44, active_workers=20/20
+2026-02-23 10:02:24,838 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RequestHandler.cpp
+2026-02-23 10:02:24,916 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/tptimer.h
+2026-02-23 10:02:24,994 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/README.md
+2026-02-23 10:02:25,142 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManager.h
+2026-02-23 10:02:25,263 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/Module.h
+2026-02-23 10:02:25,610 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/Tests/L1Tests/CMakeLists.txt
+2026-02-23 10:02:25,763 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsUUID.h
+2026-02-23 10:02:25,772 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/Module.h (ext=.h, size=905)
+2026-02-23 10:02:25,846 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/cmake/FindJsonCpp.cmake
+2026-02-23 10:02:26,083 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/WebBridge.h
+2026-02-23 10:02:26,095 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:26,101 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleManagerImplementation.cpp:chunk1, Duration: 94304ms, PromptTokens: 13508, CompletionTokens: 1313, Cost: $0.00188
+2026-02-23 10:02:26,202 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 10:02:26,687 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/Module.h
+2026-02-23 10:02:26,702 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/WsManager.h
+2026-02-23 10:02:26,851 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/RDKWindowManagerImplementation.cpp
+2026-02-23 10:02:27,251 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManagerImplementation.cpp
+2026-02-23 10:02:27,521 - Knowledge - INFO - Worker kw20 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/CMakeLists.txt
+2026-02-23 10:02:27,562 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsFirebolt.h
+2026-02-23 10:02:27,632 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/cmake/FindJsonCpp.cmake (ext=.cmake, size=893)
+2026-02-23 10:02:27,846 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CHANGELOG.md
+2026-02-23 10:02:27,970 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerImplementation.cpp
+2026-02-23 10:02:27,971 - Knowledge - INFO - Async storing batch of 6 embeddings
+2026-02-23 10:02:27,972 - Knowledge - INFO - [LLM_CALL] Completed: LifecycleManagerImplementation.h:chunk1, Duration: 64554ms, PromptTokens: 3776, CompletionTokens: 1109, Cost: $0.00082
+2026-02-23 10:02:27,972 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:02:28,072 - Knowledge - INFO - Worker kw16 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CONTRIBUTING.md
+2026-02-23 10:02:28,195 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManager.cpp
+2026-02-23 10:02:28,288 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsFile.h
+2026-02-23 10:02:28,366 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/Module.cpp
+2026-02-23 10:02:28,454 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/CMakeLists.txt
+2026-02-23 10:02:28,536 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/CMakeLists.txt (ext=.txt, size=3442)
+2026-02-23 10:02:28,610 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/PluginInterfaceBuilder.h
+2026-02-23 10:02:28,709 - Knowledge - INFO - Worker kw13 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/HttpClient.h
+2026-02-23 10:02:28,794 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CHANGELOG.md (ext=.md, size=91372)
+2026-02-23 10:02:28,876 - Knowledge - WARNING - Timeout processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/ApplicationContext.cpp after 90s - using fallback metadata
+2026-02-23 10:02:28,928 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/AIConfiguration.h
+2026-02-23 10:02:29,032 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerImplementation.h
+2026-02-23 10:02:29,033 - Knowledge - INFO - [LLM_CALL] Completed: ApplicationContext.h:chunk1, Duration: 30669ms, PromptTokens: 2522, CompletionTokens: 932, Cost: $0.00063
+2026-02-23 10:02:29,110 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RialtoConnector.h
+2026-02-23 10:02:29,202 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CONTRIBUTING.md (ext=.md, size=267)
+2026-02-23 10:02:29,359 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsfileExists.h
+2026-02-23 10:02:29,561 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RDKWindowManager/CHANGELOG.md
+2026-02-23 10:02:29,569 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/DownloadManager/DownloadManager.h
+2026-02-23 10:02:29,715 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/helpers/UtilsInputValidator.h
+2026-02-23 10:02:29,930 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/build_dependencies.sh
+2026-02-23 10:02:30,123 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbySpecGenerator.h
+2026-02-23 10:02:30,301 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/ApplicationContext.h
+2026-02-23 10:02:30,301 - Knowledge - INFO - [LLM_CALL] Completed: WebBridgeSDK.js:chunk1, Duration: 26298ms, PromptTokens: 3910, CompletionTokens: 589, Cost: $0.00063
+2026-02-23 10:02:30,373 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterUtils.h
+2026-02-23 10:02:30,650 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/AppManager/AppManagerImplementation.h
+2026-02-23 10:02:30,888 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManager.cpp
+2026-02-23 10:02:31,001 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/WindowManagerConnector.h
+2026-02-23 10:02:31,209 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeSDK.js
+2026-02-23 10:02:31,211 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 293, Duration: 2ms
+2026-02-23 10:02:31,302 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterUtils.h (ext=.h, size=1105)
+2026-02-23 10:02:31,553 - Knowledge - INFO - Worker kw11 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/UserIdManager.cpp
+2026-02-23 10:02:31,628 - Knowledge - INFO - Worker kw5 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Module.h
+2026-02-23 10:02:31,720 - Knowledge - INFO - [kw6] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=187/256 (73.0%)
+2026-02-23 10:02:31,720 - Knowledge - INFO - [kw17] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=187/256 (73.0%)
+2026-02-23 10:02:31,783 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 573ms
+2026-02-23 10:02:31,819 - Knowledge - INFO - [kw18] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=187/256 (73.0%)
+2026-02-23 10:02:31,912 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterLock.h
+2026-02-23 10:02:32,016 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/UserIdManager.cpp (ext=.cpp, size=1647)
+2026-02-23 10:02:32,114 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Module.h (ext=.h, size=878)
+2026-02-23 10:02:32,225 - Knowledge - INFO - [kw14] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=189/256 (73.8%)
+2026-02-23 10:02:32,278 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:32,378 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:32,468 - Knowledge - INFO - Progress: 71.9% | Files: 189/256 | Rate: 0.96 files/sec | Queue: 32
+2026-02-23 10:02:32,514 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 293, Duration: 0ms
+2026-02-23 10:02:32,514 - Knowledge - INFO - [kw9] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=193/256 (75.4%)
+2026-02-23 10:02:32,515 - Knowledge - INFO - [kw1] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=193/256 (75.4%)
+2026-02-23 10:02:32,515 - Knowledge - INFO - [kw10] Queue=32, InProgress=0, PendingWorkers=20/20, Completed=193/256 (75.4%)
+2026-02-23 10:02:32,580 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:32,654 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterLock.h (ext=.h, size=962)
+2026-02-23 10:02:32,910 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:33,225 - Knowledge - INFO - [kw12] Queue=24, InProgress=0, PendingWorkers=20/20, Completed=193/256 (75.4%)
+2026-02-23 10:02:33,336 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:02:33,336 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:02:33,336 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 823ms
+2026-02-23 10:02:33,390 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/HttpClient.h (small file (2367 bytes))
+2026-02-23 10:02:33,462 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:33,536 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:33,612 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=32, active_workers=20/20
+2026-02-23 10:02:33,765 - Knowledge - INFO - Worker kw15 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/ContainerUtils.h
+2026-02-23 10:02:33,914 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=24, active_workers=20/20
+2026-02-23 10:02:34,019 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilter.h
+2026-02-23 10:02:34,091 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/WebInspector.cpp
+2026-02-23 10:02:34,167 - Knowledge - INFO - Progress: 74.2% | Files: 194/256 | Rate: 0.96 files/sec | Queue: 16
+2026-02-23 10:02:34,167 - Knowledge - INFO - [kw4] Queue=16, InProgress=0, PendingWorkers=20/20, Completed=194/256 (75.8%)
+2026-02-23 10:02:34,168 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:34,169 - Knowledge - INFO - Async storing batch of 4 embeddings
+2026-02-23 10:02:34,170 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:34,202 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:34,204 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:34,204 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:34,243 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:02:34,356 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:34,430 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:34,546 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:34,637 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/ContainerUtils.h (ext=.h, size=823)
+2026-02-23 10:02:34,727 - Knowledge - INFO - Async storing batch of 5 embeddings
+2026-02-23 10:02:34,832 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilter.h (ext=.h, size=1438)
+2026-02-23 10:02:34,913 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilter.cpp
+2026-02-23 10:02:35,124 - Knowledge - INFO - Batch sizing: calculated=4, max_allowed=10, queue=16, active_workers=19/20
+2026-02-23 10:02:35,224 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/CMakeLists.txt
+2026-02-23 10:02:35,377 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterUtils.c
+2026-02-23 10:02:35,475 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/CMakeLists.txt
+2026-02-23 10:02:35,563 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerImplementation.cpp
+2026-02-23 10:02:35,668 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/RuntimeManagerHandler.h
+2026-02-23 10:02:35,747 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/ApplicationContext.h
+2026-02-23 10:02:35,957 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfConstants.h
+2026-02-23 10:02:36,069 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfSupport.cpp
+2026-02-23 10:02:36,185 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/AIConfiguration.cpp
+2026-02-23 10:02:36,355 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RialtoConnector.h (small file (2424 bytes))
+2026-02-23 10:02:36,456 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/CHANGELOG.md
+2026-02-23 10:02:37,965 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbySpecGenerator.cpp
+2026-02-23 10:02:36,694 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/CMakeLists.txt
+2026-02-23 10:02:36,874 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 293, Duration: 0ms
+2026-02-23 10:02:36,931 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/WebBridge.h
+2026-02-23 10:02:37,014 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ApplicationConfiguration.h
+2026-02-23 10:02:37,106 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/CMakeLists.txt (ext=.txt, size=7542)
+2026-02-23 10:02:37,326 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/WindowManagerHandler.cpp
+2026-02-23 10:02:37,445 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionRequest.h
+2026-02-23 10:02:37,518 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/IEventHandler.h
+2026-02-23 10:02:37,735 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfConstants.h (ext=.h, size=696)
+2026-02-23 10:02:37,826 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfOCIConfigGenerator.h
+2026-02-23 10:02:36,586 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/Debugger.h
+2026-02-23 10:02:37,982 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:02:38,133 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/CHANGELOG.md (ext=.md, size=1015)
+2026-02-23 10:02:38,242 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManagerImplementation.h
+2026-02-23 10:02:38,356 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/CMakeLists.txt (ext=.txt, size=2740)
+2026-02-23 10:02:38,474 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 1600ms
+2026-02-23 10:02:38,502 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:38,592 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/WebBridgeSDK.js
+2026-02-23 10:02:38,715 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ApplicationConfiguration.h (ext=.h, size=1741)
+2026-02-23 10:02:38,744 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:38,803 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbyEventListener.cpp
+2026-02-23 10:02:38,917 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/State.cpp
+2026-02-23 10:02:39,023 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/StateTransitionHandler.cpp
+2026-02-23 10:02:39,142 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/Module.h
+2026-02-23 10:02:39,236 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfOCIConfigGenerator.cpp
+2026-02-23 10:02:39,417 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/README.md
+2026-02-23 10:02:39,548 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/Debugger.h (ext=.h, size=568)
+2026-02-23 10:02:39,903 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:39,988 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RialtoConnector.cpp
+2026-02-23 10:02:40,133 - Knowledge - INFO - Worker kw10 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Module.cpp
+2026-02-23 10:02:40,326 - Knowledge - INFO - Worker kw6 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/ContainerUtils.cpp
+2026-02-23 10:02:40,452 - Knowledge - INFO - Progress: 78.1% | Files: 201/256 | Rate: 0.97 files/sec | Queue: 0
+2026-02-23 10:02:40,510 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/WindowManagerConnector.h (small file (2853 bytes))
+2026-02-23 10:02:40,715 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/js/calc_server.html
+2026-02-23 10:02:40,849 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManagerImplementation.cpp
+2026-02-23 10:02:40,942 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:41,152 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManager.h
+2026-02-23 10:02:41,379 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/ApplicationContext.cpp
+2026-02-23 10:02:41,451 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/LifecycleManager/LifecycleManagerImplementation.h
+2026-02-23 10:02:41,598 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/WebBridge/WebBridge.cpp
+2026-02-23 10:02:41,698 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfPackageBuilder.h
+2026-02-23 10:02:41,814 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/README.md (ext=.md, size=142)
+2026-02-23 10:02:41,947 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/WebInspector.h
+2026-02-23 10:02:42,260 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/WindowManagerConnector.cpp
+2026-02-23 10:02:42,451 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Module.cpp (ext=.cpp, size=765)
+2026-02-23 10:02:42,647 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/WebInspector.cpp (small file (2032 bytes))
+2026-02-23 10:02:42,781 - Knowledge - INFO - Async storage completed for 6 embeddings
+2026-02-23 10:02:43,088 - Knowledge - INFO - Worker kw18 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbyEventListener.h
+2026-02-23 10:02:43,201 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RialtoConnector.h
+2026-02-23 10:02:43,336 - Knowledge - INFO - Worker kw14 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfSupport.h
+2026-02-23 10:02:43,876 - Knowledge - INFO - Worker kw9 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfPackageBuilder.cpp
+2026-02-23 10:02:44,001 - Knowledge - INFO - [LLM_CALL] Completed: build_dependencies.sh:chunk1, Duration: 10666ms, PromptTokens: 4038, CompletionTokens: 59, Cost: $0.00043
+2026-02-23 10:02:44,021 - Knowledge - INFO - Worker kw1 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/UserIdManager.h
+2026-02-23 10:02:44,092 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/WebInspector.h (ext=.h, size=962)
+2026-02-23 10:02:44,220 - Knowledge - INFO - Worker kw12 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/IEventHandler.h
+2026-02-23 10:02:45,149 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/build_dependencies.sh
+2026-02-23 10:02:45,275 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/UserIdManager.h (ext=.h, size=822)
+2026-02-23 10:02:45,407 - Knowledge - INFO - Worker kw17 processing /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterLock.cpp
+2026-02-23 10:02:45,518 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/IEventHandler.h (ext=.h, size=1308)
+2026-02-23 10:02:45,978 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterLock.cpp (ext=.cpp, size=1998)
+2026-02-23 10:02:46,184 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:02:46,186 - Knowledge - INFO - [LLM_CALL] Completed: PackageManagerImplementation.cpp:chunk1, Duration: 14976ms, PromptTokens: 22330, CompletionTokens: 1098, Cost: $0.00267
+2026-02-23 10:02:46,245 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterUtils.h
+2026-02-23 10:02:46,558 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManagerImplementation.cpp
+2026-02-23 10:02:47,269 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterLock.h
+2026-02-23 10:02:47,906 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/ContainerUtils.h
+2026-02-23 10:02:48,050 - Knowledge - INFO - [LLM_CALL] Completed: HttpClient.cpp:chunk1, Duration: 16268ms, PromptTokens: 2340, CompletionTokens: 429, Cost: $0.00041
+2026-02-23 10:02:48,306 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/HttpClient.cpp
+2026-02-23 10:02:48,893 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 291, Duration: 0ms
+2026-02-23 10:02:49,164 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 272ms
+2026-02-23 10:02:49,388 - Knowledge - INFO - Progress: 82.0% | Files: 211/256 | Rate: 0.98 files/sec | Queue: 0
+2026-02-23 10:02:49,390 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:49,523 - Knowledge - INFO - [LLM_CALL] Completed: RuntimeManager.cpp:chunk1, Duration: 12666ms, PromptTokens: 3070, CompletionTokens: 544, Cost: $0.00052
+2026-02-23 10:02:49,775 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManagerImplementation.cpp
+2026-02-23 10:02:49,853 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManager.cpp
+2026-02-23 10:02:49,907 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:50,037 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/cmake/FindCurl.cmake
+2026-02-23 10:02:50,090 - Knowledge - INFO - [LLM_CALL] Completed: PackageManager.h:chunk1, Duration: 18880ms, PromptTokens: 2552, CompletionTokens: 408, Cost: $0.00042
+2026-02-23 10:02:50,254 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilter.h
+2026-02-23 10:02:50,521 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/cmake/FindJsonCpp.cmake
+2026-02-23 10:02:50,525 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManager.h
+2026-02-23 10:02:50,537 - Knowledge - INFO - [LLM_CALL] Completed: PackageManager.cpp:chunk1, Duration: 16326ms, PromptTokens: 3564, CompletionTokens: 746, Cost: $0.00065
+2026-02-23 10:02:50,733 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/Debugger.h
+2026-02-23 10:02:50,867 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/HttpClient.h
+2026-02-23 10:02:50,999 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManager.cpp
+2026-02-23 10:02:51,348 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/WebInspector.h
+2026-02-23 10:02:51,427 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-23 10:02:51,797 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 370ms
+2026-02-23 10:02:52,209 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterLock.cpp
+2026-02-23 10:02:52,350 - Knowledge - INFO - Progress: 84.4% | Files: 217/256 | Rate: 0.98 files/sec | Queue: 0
+2026-02-23 10:02:52,355 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:52,636 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManager.h (small file (2204 bytes))
+2026-02-23 10:02:52,649 - Knowledge - INFO - [LLM_CALL] Completed: PackageManagerImplementation.h:chunk1, Duration: 18481ms, PromptTokens: 6580, CompletionTokens: 829, Cost: $0.00099
+2026-02-23 10:02:52,710 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CHANGELOG.md
+2026-02-23 10:02:53,053 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManagerImplementation.h
+2026-02-23 10:02:53,099 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfPackageBuilder.h (small file (3047 bytes))
+2026-02-23 10:02:53,426 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/build_dependencies.sh
+2026-02-23 10:02:54,180 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:54,195 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManager.cpp
+2026-02-23 10:02:54,297 - Knowledge - INFO - [LLM_CALL] Completed: AIConfiguration.h:chunk1, Duration: 20130ms, PromptTokens: 2240, CompletionTokens: 879, Cost: $0.00058
+2026-02-23 10:02:54,407 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/HttpClient.cpp
+2026-02-23 10:02:54,487 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/UserIdManager.cpp
+2026-02-23 10:02:54,608 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/AIConfiguration.h
+2026-02-23 10:02:54,609 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-23 10:02:54,712 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManager.cpp
+2026-02-23 10:02:55,008 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 399ms
+2026-02-23 10:02:55,271 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/Module.h
+2026-02-23 10:02:55,271 - Knowledge - INFO - Progress: 86.7% | Files: 223/256 | Rate: 1.00 files/sec | Queue: 0
+2026-02-23 10:02:55,504 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/CMakeLists.txt
+2026-02-23 10:02:55,509 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:55,646 - Knowledge - INFO - [LLM_CALL] Completed: DobbySpecGenerator.h:chunk1, Duration: 17184ms, PromptTokens: 2790, CompletionTokens: 1162, Cost: $0.00074
+2026-02-23 10:02:55,804 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManager.h
+2026-02-23 10:02:55,902 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbySpecGenerator.h
+2026-02-23 10:02:56,047 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/PackageManagerImplementation.h
+2026-02-23 10:02:56,200 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/PackageManager/Module.cpp
+2026-02-23 10:02:56,209 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:02:56,394 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/CONTRIBUTING.md
+2026-02-23 10:02:56,461 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/AIConfiguration.h
+2026-02-23 10:02:56,678 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbySpecGenerator.h
+2026-02-23 10:02:56,866 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/WindowManagerConnector.h
+2026-02-23 10:02:57,076 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Module.h
+2026-02-23 10:02:57,685 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-23 10:02:57,856 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 172ms
+2026-02-23 10:02:58,020 - Knowledge - INFO - Progress: 89.1% | Files: 228/256 | Rate: 1.00 files/sec | Queue: 0
+2026-02-23 10:02:59,020 - Knowledge - INFO - Fast-tracked /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbyEventListener.h (small file (2683 bytes))
+2026-02-23 10:02:59,181 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:02:59,709 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:59,803 - Knowledge - INFO - Async storage completed for 4 embeddings
+2026-02-23 10:02:59,889 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:02:59,975 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:03:00,053 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:03:02,740 - Knowledge - INFO - Async storage completed for 5 embeddings
+2026-02-23 10:03:07,111 - Knowledge - INFO - [LLM_CALL] Completed: RalfPackageBuilder.cpp:chunk1, Duration: 13685ms, PromptTokens: 2712, CompletionTokens: 454, Cost: $0.00045
+2026-02-23 10:03:07,405 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfPackageBuilder.cpp
+2026-02-23 10:03:09,997 - Knowledge - INFO - [LLM_CALL] Completed: NetFilter.cpp:chunk1, Duration: 24835ms, PromptTokens: 3854, CompletionTokens: 458, Cost: $0.00057
+2026-02-23 10:03:10,227 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilter.cpp
+2026-02-23 10:03:13,920 - Knowledge - INFO - [LLM_CALL] Completed: ContainerUtils.cpp:chunk1, Duration: 20501ms, PromptTokens: 4450, CompletionTokens: 585, Cost: $0.00068
+2026-02-23 10:03:14,383 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/ContainerUtils.cpp
+2026-02-23 10:03:14,506 - Knowledge - INFO - [LLM_CALL] Completed: RalfOCIConfigGenerator.h:chunk1, Duration: 20856ms, PromptTokens: 3356, CompletionTokens: 657, Cost: $0.00060
+2026-02-23 10:03:14,864 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfOCIConfigGenerator.h
+2026-02-23 10:03:15,202 - Knowledge - INFO - [LLM_CALL] Completed: NetFilterUtils.c:chunk1, Duration: 30039ms, PromptTokens: 16972, CompletionTokens: 969, Cost: $0.00208
+2026-02-23 10:03:15,699 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterUtils.c
+2026-02-23 10:03:15,701 - Knowledge - INFO - [LLM_CALL] Completed: RialtoConnector.cpp:chunk1, Duration: 29591ms, PromptTokens: 3076, CompletionTokens: 532, Cost: $0.00052
+2026-02-23 10:03:16,216 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RialtoConnector.cpp
+2026-02-23 10:03:16,296 - Knowledge - INFO - [LLM_CALL] Completed: RalfSupport.h:chunk1, Duration: 23220ms, PromptTokens: 2934, CompletionTokens: 664, Cost: $0.00056
+2026-02-23 10:03:16,758 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfSupport.h
+2026-02-23 10:03:17,014 - Knowledge - INFO - [LLM_CALL] Completed: RalfOCIConfigGenerator.cpp:chunk1, Duration: 31843ms, PromptTokens: 9078, CompletionTokens: 863, Cost: $0.00125
+2026-02-23 10:03:17,435 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfOCIConfigGenerator.cpp
+2026-02-23 10:03:18,305 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:18,655 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/WebInspector.cpp
+2026-02-23 10:03:18,750 - Knowledge - INFO - [LLM_CALL] Completed: WindowManagerConnector.cpp:chunk1, Duration: 24142ms, PromptTokens: 3442, CompletionTokens: 650, Cost: $0.00060
+2026-02-23 10:03:18,967 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilter.cpp
+2026-02-23 10:03:19,062 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/WindowManagerConnector.cpp
+2026-02-23 10:03:19,073 - Knowledge - INFO - [LLM_CALL] Completed: RalfSupport.cpp:chunk1, Duration: 33175ms, PromptTokens: 4482, CompletionTokens: 681, Cost: $0.00072
+2026-02-23 10:03:19,335 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/CMakeLists.txt
+2026-02-23 10:03:19,383 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfSupport.cpp
+2026-02-23 10:03:19,658 - Knowledge - INFO - [LLM_CALL] Completed: DobbyEventListener.cpp:chunk1, Duration: 34494ms, PromptTokens: 3488, CompletionTokens: 647, Cost: $0.00061
+2026-02-23 10:03:19,942 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbyEventListener.cpp
+2026-02-23 10:03:20,047 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/ContainerUtils.cpp
+2026-02-23 10:03:20,338 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:20,410 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:20,446 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:20,854 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfSupport.cpp
+2026-02-23 10:03:20,977 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/CHANGELOG.md
+2026-02-23 10:03:21,178 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfConstants.h
+2026-02-23 10:03:21,390 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfOCIConfigGenerator.h
+2026-02-23 10:03:21,680 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RialtoConnector.cpp
+2026-02-23 10:03:21,962 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfOCIConfigGenerator.cpp
+2026-02-23 10:03:21,977 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/README.md
+2026-02-23 10:03:22,906 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/UserIdManager.h
+2026-02-23 10:03:22,948 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfPackageBuilder.h
+2026-02-23 10:03:22,962 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/WindowManagerConnector.cpp
+2026-02-23 10:03:22,967 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:23,577 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/CMakeLists.txt
+2026-02-23 10:03:25,429 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/IEventHandler.h
+2026-02-23 10:03:26,007 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfPackageBuilder.cpp
+2026-02-23 10:03:26,715 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbyEventListener.cpp
+2026-02-23 10:03:28,191 - Knowledge - INFO - [LLM_CALL] Completed: AIConfiguration.cpp:chunk1, Duration: 43032ms, PromptTokens: 7556, CompletionTokens: 1219, Cost: $0.00124
+2026-02-23 10:03:28,677 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/AIConfiguration.cpp
+2026-02-23 10:03:29,595 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-23 10:03:29,960 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 365ms
+2026-02-23 10:03:30,493 - Knowledge - INFO - Progress: 96.9% | Files: 248/256 | Rate: 0.96 files/sec | Queue: 0
+2026-02-23 10:03:31,230 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManager.h
+2026-02-23 10:03:31,293 - Knowledge - INFO - [LLM_CALL] Completed: DobbySpecGenerator.cpp:chunk1, Duration: 37257ms, PromptTokens: 19512, CompletionTokens: 1455, Cost: $0.00253
+2026-02-23 10:03:31,610 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbySpecGenerator.cpp
+2026-02-23 10:03:31,697 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ralf/RalfSupport.h
+2026-02-23 10:03:32,337 - Knowledge - INFO - [LLM_CALL] Completed: RuntimeManagerImplementation.h:chunk1, Duration: 31700ms, PromptTokens: 5264, CompletionTokens: 1202, Cost: $0.00101
+2026-02-23 10:03:32,488 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManagerImplementation.h
+2026-02-23 10:03:32,803 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:32,968 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/AIConfiguration.cpp
+2026-02-23 10:03:33,182 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbySpecGenerator.cpp
+2026-02-23 10:03:33,391 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManagerImplementation.h
+2026-02-23 10:03:33,589 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Module.cpp
+2026-02-23 10:03:49,018 - Knowledge - INFO - [LLM_CALL] Completed: RuntimeManagerImplementation.cpp:chunk1, Duration: 55741ms, PromptTokens: 22190, CompletionTokens: 5615, Cost: $0.00447
+2026-02-23 10:03:49,214 - Knowledge - INFO - done ingest for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManagerImplementation.cpp
+2026-02-23 10:03:49,419 - Knowledge - INFO - Processing batch of 4 files
+2026-02-23 10:03:49,621 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/Gateway/NetFilterUtils.c
+2026-02-23 10:03:49,810 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/ApplicationConfiguration.h
+2026-02-23 10:03:49,969 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/RuntimeManagerImplementation.cpp
+2026-02-23 10:03:50,177 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/325511/b5537ne/entservices-appmanagers-325511/RuntimeManager/DobbyEventListener.h
+2026-02-23 10:03:50,713 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 273, Duration: 0ms
+2026-02-23 10:03:50,874 - Knowledge - INFO - [WEBSOCKET] Sent: Type=unknown, Size: ?, Duration: 161ms
+2026-02-23 10:03:51,061 - Knowledge - INFO - Progress: 100.0% | Files: 256/256 | Rate: 0.91 files/sec | Queue: 0
+2026-02-23 10:03:51,236 - Knowledge - INFO - Knowledge creation complete
+2026-02-23 10:03:51,400 - Knowledge - INFO - ==================================================
+2026-02-23 10:03:51,581 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-02-23 10:03:51,783 - Knowledge - INFO - ==================================================
+2026-02-23 10:03:52,002 - Knowledge - INFO - Total processing time: 280.78 seconds (4.68 minutes)
+2026-02-23 10:03:52,190 - Knowledge - INFO - Files processed: 0
+2026-02-23 10:03:52,384 - Knowledge - INFO - Processing rate: 0.00 files/second
+2026-02-23 10:03:52,578 - Knowledge - INFO - 
+[TIME_BREAKDOWN]
+2026-02-23 10:03:52,796 - Knowledge - INFO - File Reading: 0.00s (0.0%)
+2026-02-23 10:03:53,001 - Knowledge - INFO - LLM Processing: 4710.71s (1677.7%)
+2026-02-23 10:03:53,189 - Knowledge - INFO - MongoDB Operations: 0.00s (0.0%)
+2026-02-23 10:03:53,343 - Knowledge - INFO - Redis Operations: 0.00s (0.0%)
+2026-02-23 10:03:53,538 - Knowledge - INFO - WebSocket Communication: 14.95s (5.3%)
+2026-02-23 10:03:53,712 - Knowledge - INFO - 
+[LLM_STATS]
+2026-02-23 10:03:53,879 - Knowledge - INFO - Total LLM calls: 93
+2026-02-23 10:03:54,058 - Knowledge - INFO - Average LLM response time: 50653ms
+2026-02-23 10:03:54,214 - Knowledge - INFO - Average prompt tokens: 5564.5
+2026-02-23 10:03:54,361 - Knowledge - INFO - Average completion tokens: 790.5
+2026-02-23 10:03:54,504 - Knowledge - INFO - Total prompt tokens: 517498
+2026-02-23 10:03:54,686 - Knowledge - INFO - Total completion tokens: 73517
+2026-02-23 10:03:54,844 - Knowledge - INFO - Total LLM cost: $0.0812
+2026-02-23 10:03:55,013 - Knowledge - INFO - 
+[DATABASE_STATS]
+2026-02-23 10:03:55,229 - Knowledge - INFO - MongoDB operations: 0
+2026-02-23 10:03:55,434 - Knowledge - INFO - Redis operations: 0
+2026-02-23 10:03:55,613 - Knowledge - INFO - 
+[COMMUNICATION_STATS]
+2026-02-23 10:03:55,811 - Knowledge - INFO - WebSocket messages sent: 39
+2026-02-23 10:03:55,990 - Knowledge - INFO - Average message size: 143.7 bytes
+2026-02-23 10:03:56,166 - Knowledge - INFO - 
+[WORKER_STATS]
+2026-02-23 10:03:56,321 - Knowledge - INFO - 
+[FILE_TYPE_STATS]
+2026-02-23 10:03:56,483 - Knowledge - INFO - 
+[SLOWEST_FILES]
+2026-02-23 10:03:56,656 - Knowledge - INFO - ==================================================
+2026-02-23 10:03:56,827 - Knowledge - INFO - ==================================================
+2026-02-23 10:03:57,017 - Knowledge - INFO - KNOWLEDGE GRAPH GENERATION PERFORMANCE SUMMARY
+2026-02-23 10:03:57,203 - Knowledge - INFO - ==================================================
+2026-02-23 10:03:57,385 - Knowledge - INFO - Total processing time: 286.27 seconds (4.77 minutes)
+2026-02-23 10:03:57,580 - Knowledge - INFO - Files processed: 256 of 256
+2026-02-23 10:03:57,739 - Knowledge - INFO - Processing rate: 0.89 files/second
+2026-02-23 10:03:57,943 - Knowledge - INFO - WebSocket messages sent: 19
+2026-02-23 10:03:58,123 - Knowledge - INFO - MongoDB operations: 256
+2026-02-23 10:03:58,290 - Knowledge - INFO - Average MongoDB ops per file: 1.00
+2026-02-23 10:03:58,499 - Knowledge - INFO - LLM costs: $0.0812
+2026-02-23 10:03:58,660 - Knowledge - INFO - Prompt tokens: 517498
+2026-02-23 10:03:58,903 - Knowledge - INFO - Completion tokens: 73517
+2026-02-23 10:03:59,123 - Knowledge - INFO - Updating org costs, total cost: 0.08115660000000001
+2026-02-23 10:04:00,392 - Knowledge - INFO - [WEBSOCKET] Sent: Type=progress_update, Size: 270, Duration: 0ms
+2026-02-23 10:04:00,560 - Knowledge - INFO - Saving knowledge to Redis...
+2026-02-23 10:04:00,973 - Knowledge - INFO - Knowledge saved to Redis successfully
